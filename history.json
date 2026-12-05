@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-04",
+  "last_run_date": "2026-12-05",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -114,8 +114,8 @@
       }
     },
     "obra/superpowers": {
-      "streak": 17,
-      "last_seen_date": "2026-12-04",
+      "streak": 18,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "一个智能体（Agentic）技能框架与软件开发方法论，旨在帮助开发者更高效地构建、组织和运行 AI Agent 的能力与工作流。",
         "configuration": "通常需要 Python 运行环境，安装相关的依赖库，并需要配置相应的大语言模型（LLM）API 密钥（如 OpenAI 等）。"
@@ -170,8 +170,8 @@
       }
     },
     "cursor/plugins": {
-      "streak": 17,
-      "last_seen_date": "2026-12-04",
+      "streak": 18,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "Cursor 编辑器的插件规范定义及官方核心插件合集，用于扩展 Cursor 的 AI 辅助功能。",
         "configuration": "需要 Cursor 编辑器环境以及用于开发/调试插件的 Node.js/TypeScript 编译环境。"
@@ -322,16 +322,16 @@
       }
     },
     "p-e-w/heretic": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "用于自动移除大语言模型（LLM）安全审查和对齐限制的工具，使用户能够获取无过滤、无阻碍的模型输出。",
         "configuration": "需要 Python 运行环境、PyTorch 等深度学习框架，以及能够运行本地开源大模型（如 Llama 等）的 GPU 显卡硬件支持。"
       }
     },
     "TauricResearch/TradingAgents": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "一个基于多智能体（Multi-Agents）架构和大语言模型（LLM）的金融量化交易决策与分析框架。",
         "configuration": "需要 Python 环境，相关的量化数据分析依赖包，以及用于驱动智能体的 LLM（如 OpenAI API 密钥或本地部署的大模型）。"
@@ -506,8 +506,8 @@
       }
     },
     "mvanhorn/last30days-skill": {
-      "streak": 18,
-      "last_seen_date": "2026-12-04",
+      "streak": 19,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "一个 AI 智能体（Agent）技能，能够自动检索并研究 Reddit、X（Twitter）、YouTube、Hacker News、Polymarket 及全网关于特定主题的最新信息，并生成一份有据可依的综合提炼报告。",
         "configuration": "需要 AI Agent 框架运行环境（如 Dify、LangChain 或相关 Agent 平台），以及各大社交媒体平台、搜索引擎的 API 密钥（如 Reddit API, YouTube API 等）和大语言模型（LLM）的 API 访问权限。"
@@ -1130,8 +1130,8 @@
       }
     },
     "mattpocock/skills": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "一个工程技能和最佳实践知识库，收集了作者个人的 Claude AI 助手规则与上下文（.claude 目录），用于提升工程协作与 AI 辅助编程效率。",
         "configuration": "无需特殊的运行环境和硬件要求。该项目主要由 Markdown 文档和配置文件组成，直接阅读即可，或需要支持自定义上下文规则的 AI 工具（如 Claude）来加载这些配置。"
@@ -1794,8 +1794,8 @@
       }
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "streak": 21,
-      "last_seen_date": "2026-12-04",
+      "streak": 22,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "为 AI 编码助手提供 Chrome 开发者工具的 MCP（模型上下文协议）连接器，使 AI 能够控制、检查和调试 Chrome 浏览器，进行前端网页的交互与调试工作。",
         "configuration": "需要 Node.js 运行环境、Chrome 浏览器，以及兼容 MCP 协议的 AI 客户端（如 Claude Desktop ）。"
@@ -2122,8 +2122,8 @@
       }
     },
     "VoltAgent/awesome-design-md": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "收集并分析了各大主流品牌设计系统的 DESIGN.md 规范文件。开发者可以直接将这些规范文件放入项目中，让 AI 编程助手（如 Cursor 等）根据规范自动生成相匹配的 UI 界面。",
         "configuration": "支持 Markdown 的文本编辑器，以及集成了 AI 编程助手（如 GitHub Copilot、Cursor、Claude Dev 等）的软件开发环境，无需特殊硬件支持。"
@@ -2234,8 +2234,8 @@
       }
     },
     "google-labs-code/stitch-skills": {
-      "streak": 19,
-      "last_seen_date": "2026-12-04",
+      "streak": 20,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "专为 Stitch MCP（模型上下文协议）服务器设计的 Agent 技能库，遵循 Agent Skills 开放标准，用于增强 Cursor、Claude Code、Gemini CLI 等 AI 编程助手的工具调用能力。",
         "configuration": "需要 Stitch MCP 运行环境，兼容的 AI 编程 Agent（如 Cursor），以及 Node.js/TypeScript 或 Python 的基础开发与运行环境。"
@@ -3434,8 +3434,8 @@
       }
     },
     "cathrynlavery/diagram-design": {
-      "streak": 15,
-      "last_seen_date": "2026-12-04",
+      "streak": 16,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "专为 Claude Code 提供的 29 种编辑图表类型，采用独立的 HTML + SVG 格式，不依赖复杂的第三方渲染库。",
         "configuration": "无需复杂的配置，任何支持 HTML 和 SVG 的现代浏览器或 AI 终端环境均可直接使用。"
@@ -3586,8 +3586,8 @@
       }
     },
     "HKUDS/CLI-Anything": {
-      "streak": 16,
-      "last_seen_date": "2026-12-04",
+      "streak": 17,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "旨在将各种传统软件转化为适用于 AI Agent（智能体）的原生应用。通过 CLI-Hub 提供的统一命令行交互通道，使大语言模型（LLM）智能体能够无缝操控和调度各类软件系统。",
         "configuration": "通常需要 Python 3.8+ 运行环境，安装项目所需的依赖库，配置大语言模型（如 OpenAI 等）的 API 密钥，并在支持标准命令行操作的操作系统（如 Linux, macOS, Windows）下运行。"
@@ -4746,8 +4746,8 @@
       }
     },
     "zhouxiaoka/autoclip": {
-      "streak": 15,
-      "last_seen_date": "2026-12-04",
+      "streak": 16,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "一款基于 AI 驱动的智能视频高光提取与自动剪辑的二创工具，能够自动识别并切分视频中的精彩瞬间。",
         "configuration": "通常需要 Python 运行环境，用于视频处理的 FFmpeg 工具。由于涉及 AI 模型推理，建议配置具有 GPU 算力的硬件设备，并安装相关的深度学习框架和依赖库。"
@@ -5986,8 +5986,8 @@
       }
     },
     "elementalsouls/Claude-BugHunter": {
-      "streak": 15,
-      "last_seen_date": "2026-12-04",
+      "streak": 16,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "专为 Claude Code 设计的漏洞挖掘与外部红队渗透测试技能包，集成 82 项技能、15 个斜杠命令、681 种已披露报告模式，覆盖 24 类核心漏洞及企业身份/基础设施攻击矩阵。",
         "configuration": "需要运行 Claude Code 工具环境，依赖 Python/Node.js 环境以及常规的 Web 与网络安全测试命令行工具。"
@@ -6114,59 +6114,67 @@
       }
     },
     "anthropics/formal-math": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "Anthropic 用于形式化数学与定理证明的研究项目，旨在结合大语言模型推进数学推理能力和形式化代码验证。",
         "configuration": "需要 Python 环境、Lean 4 / Coq 等形式化证明助手工具链，以及大模型 API 密钥或 GPU 算力支持。"
       }
     },
     "bitcoin/bitcoin": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "比特币官方核心客户端（Bitcoin Core），实现比特币网络的全节点共识机制、区块同步、交易验证与钱包管理。",
         "configuration": "需要 C++17 编译器（GCC/Clang）、CMake、Boost 等开发依赖库，以及数百 GB 以上的磁盘存储空间（用于完整区块数据同步）。"
       }
     },
     "thesysdev/openui": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "生成式 UI（Generative UI）的开源标准与框架，支持通过大语言模型直接生成、实时渲染及交互前端 UI 组件。",
         "configuration": "需要 Node.js 或 Python 运行环境、主流前端框架支持，以及接入 LLM（如 OpenAI API 或 Ollama 本地模型）的服务能力。"
       }
     },
     "andrewyng/openworker": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "吴恩达团队/个人推出的 AI Agent（智能体）工作节点执行框架，专注于大模型工作流的自动化任务调度与执行。",
         "configuration": "需要 Python 3.10+ 环境、第三方依赖包，以及大语言模型 API 密钥（如 OpenAI API Key）。"
       }
     },
     "Universidade-Livre/ciencia-da-computacao": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "提供一份开源且系统的计算机科学自学路线图及免费在线课程资源指南，涵盖本科阶段核心课程。",
         "configuration": "无特定服务端配置要求。仅需要网络浏览器访问文档，并根据具体课程需求安装相应的编程语言环境（如 Python、C/C++）和 Git。"
       }
     },
     "ravindu644/Droidspaces-OSS": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "一款适用于 Android 和 Linux 的轻量级类 LXC 容器运行时，支持在设备上原生运行完整的 Linux 发行版且零性能损耗。",
         "configuration": "需要已 Root 的 Android 设备或 Linux 系统，设备内核必须支持 LXC 相关的容器特性（如 cgroups、namespaces、namespaces 隔离），以及 C/C++ 构建环境和终端工具。"
       }
     },
     "Infisical/infisical": {
-      "streak": 1,
-      "last_seen_date": "2026-12-04",
+      "streak": 2,
+      "last_seen_date": "2026-12-05",
       "summary": {
         "what_it_does": "开源的机密信息管理平台，用于集中保护、同步和管理应用密钥（Secrets）、数字证书、访问权限控制以及 AI Agent 凭据。",
         "configuration": "推荐使用 Docker 和 Docker Compose 进行部署。开发或自建服务需 Node.js 运行时、PostgreSQL 数据库以及 Redis（用于缓存/队列）。"
+      }
+    },
+    "BitterSecurity/Decepticon": {
+      "streak": 1,
+      "last_seen_date": "2026-12-05",
+      "summary": {
+        "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
+        "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
       }
     }
   }
