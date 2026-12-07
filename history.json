@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-06",
+  "last_run_date": "2026-12-07",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -322,8 +322,8 @@
       }
     },
     "p-e-w/heretic": {
-      "streak": 3,
-      "last_seen_date": "2026-12-06",
+      "streak": 4,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "用于自动移除大语言模型（LLM）安全审查和对齐限制的工具，使用户能够获取无过滤、无阻碍的模型输出。",
         "configuration": "需要 Python 运行环境、PyTorch 等深度学习框架，以及能够运行本地开源大模型（如 Llama 等）的 GPU 显卡硬件支持。"
@@ -506,8 +506,8 @@
       }
     },
     "mvanhorn/last30days-skill": {
-      "streak": 20,
-      "last_seen_date": "2026-12-06",
+      "streak": 21,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "一个 AI 智能体（Agent）技能，能够自动检索并研究 Reddit、X（Twitter）、YouTube、Hacker News、Polymarket 及全网关于特定主题的最新信息，并生成一份有据可依的综合提炼报告。",
         "configuration": "需要 AI Agent 框架运行环境（如 Dify、LangChain 或相关 Agent 平台），以及各大社交媒体平台、搜索引擎的 API 密钥（如 Reddit API, YouTube API 等）和大语言模型（LLM）的 API 访问权限。"
@@ -1434,8 +1434,8 @@
       }
     },
     "stablyai/orca": {
-      "streak": 1,
-      "last_seen_date": "2026-12-06",
+      "streak": 2,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "一个用于运行和管理多个并行 AI 编程智能体（Agents）的开发环境（ADE），支持在桌面端和移动端使用用户自己的 API 订阅来驱动智能体。",
         "configuration": "需要支持桌面操作系统（Windows、macOS 或 Linux）或移动端设备。运行需要网络连接以及相应的 AI 编程智能体服务订阅或 API 密钥。"
@@ -1794,8 +1794,8 @@
       }
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "streak": 23,
-      "last_seen_date": "2026-12-06",
+      "streak": 24,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "为 AI 编码助手提供 Chrome 开发者工具的 MCP（模型上下文协议）连接器，使 AI 能够控制、检查和调试 Chrome 浏览器，进行前端网页的交互与调试工作。",
         "configuration": "需要 Node.js 运行环境、Chrome 浏览器，以及兼容 MCP 协议的 AI 客户端（如 Claude Desktop ）。"
@@ -2122,8 +2122,8 @@
       }
     },
     "VoltAgent/awesome-design-md": {
-      "streak": 3,
-      "last_seen_date": "2026-12-06",
+      "streak": 4,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "收集并分析了各大主流品牌设计系统的 DESIGN.md 规范文件。开发者可以直接将这些规范文件放入项目中，让 AI 编程助手（如 Cursor 等）根据规范自动生成相匹配的 UI 界面。",
         "configuration": "支持 Markdown 的文本编辑器，以及集成了 AI 编程助手（如 GitHub Copilot、Cursor、Claude Dev 等）的软件开发环境，无需特殊硬件支持。"
@@ -3434,8 +3434,8 @@
       }
     },
     "cathrynlavery/diagram-design": {
-      "streak": 17,
-      "last_seen_date": "2026-12-06",
+      "streak": 18,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "专为 Claude Code 提供的 29 种编辑图表类型，采用独立的 HTML + SVG 格式，不依赖复杂的第三方渲染库。",
         "configuration": "无需复杂的配置，任何支持 HTML 和 SVG 的现代浏览器或 AI 终端环境均可直接使用。"
@@ -3498,8 +3498,8 @@
       }
     },
     "unslothai/unsloth": {
-      "streak": 1,
-      "last_seen_date": "2026-12-06",
+      "streak": 2,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "一个用于在本地运行和训练大语言模型（LLM）及扩散模型（包括 Qwen3.8、Kimi K3、DeepSeek-V4、FLUX 等）的本地图形用户界面（UI）工具。",
         "configuration": "需要 Python 运行环境、PyTorch 框架、支持 CUDA 的 NVIDIA GPU 显卡（用于大模型推理和训练），以及相关的深度学习依赖库。"
@@ -3610,8 +3610,8 @@
       }
     },
     "jundot/omlx": {
-      "streak": 1,
-      "last_seen_date": "2026-12-06",
+      "streak": 2,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "一款专为 Apple Silicon 芯片设计的大语言模型（LLM）推理服务器，支持连续批处理和 SSD 缓存技术，并可通过 macOS 菜单栏进行直观的管理。",
         "configuration": "需要搭载 Apple Silicon（M1/M2/M3 系列）芯片的 Mac 设备，运行 macOS 系统，以及足够的 SSD 存储空间用于模型缓存。"
@@ -4746,8 +4746,8 @@
       }
     },
     "zhouxiaoka/autoclip": {
-      "streak": 17,
-      "last_seen_date": "2026-12-06",
+      "streak": 18,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "一款基于 AI 驱动的智能视频高光提取与自动剪辑的二创工具，能够自动识别并切分视频中的精彩瞬间。",
         "configuration": "通常需要 Python 运行环境，用于视频处理的 FFmpeg 工具。由于涉及 AI 模型推理，建议配置具有 GPU 算力的硬件设备，并安装相关的深度学习框架和依赖库。"
@@ -5986,8 +5986,8 @@
       }
     },
     "elementalsouls/Claude-BugHunter": {
-      "streak": 16,
-      "last_seen_date": "2026-12-05",
+      "streak": 1,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "专为 Claude Code 设计的漏洞挖掘与外部红队渗透测试技能包，集成 82 项技能、15 个斜杠命令、681 种已披露报告模式，覆盖 24 类核心漏洞及企业身份/基础设施攻击矩阵。",
         "configuration": "需要运行 Claude Code 工具环境，依赖 Python/Node.js 环境以及常规的 Web 与网络安全测试命令行工具。"
@@ -6114,32 +6114,32 @@
       }
     },
     "anthropics/formal-math": {
-      "streak": 3,
-      "last_seen_date": "2026-12-06",
+      "streak": 4,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "Anthropic 用于形式化数学与定理证明的研究项目，旨在结合大语言模型推进数学推理能力和形式化代码验证。",
         "configuration": "需要 Python 环境、Lean 4 / Coq 等形式化证明助手工具链，以及大模型 API 密钥或 GPU 算力支持。"
       }
     },
     "bitcoin/bitcoin": {
-      "streak": 3,
-      "last_seen_date": "2026-12-06",
+      "streak": 4,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "比特币官方核心客户端（Bitcoin Core），实现比特币网络的全节点共识机制、区块同步、交易验证与钱包管理。",
         "configuration": "需要 C++17 编译器（GCC/Clang）、CMake、Boost 等开发依赖库，以及数百 GB 以上的磁盘存储空间（用于完整区块数据同步）。"
       }
     },
     "thesysdev/openui": {
-      "streak": 3,
-      "last_seen_date": "2026-12-06",
+      "streak": 4,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "生成式 UI（Generative UI）的开源标准与框架，支持通过大语言模型直接生成、实时渲染及交互前端 UI 组件。",
         "configuration": "需要 Node.js 或 Python 运行环境、主流前端框架支持，以及接入 LLM（如 OpenAI API 或 Ollama 本地模型）的服务能力。"
       }
     },
     "andrewyng/openworker": {
-      "streak": 2,
-      "last_seen_date": "2026-12-05",
+      "streak": 1,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "吴恩达团队/个人推出的 AI Agent（智能体）工作节点执行框架，专注于大模型工作流的自动化任务调度与执行。",
         "configuration": "需要 Python 3.10+ 环境、第三方依赖包，以及大语言模型 API 密钥（如 OpenAI API Key）。"
@@ -6162,8 +6162,8 @@
       }
     },
     "Infisical/infisical": {
-      "streak": 3,
-      "last_seen_date": "2026-12-06",
+      "streak": 4,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "开源的机密信息管理平台，用于集中保护、同步和管理应用密钥（Secrets）、数字证书、访问权限控制以及 AI Agent 凭据。",
         "configuration": "推荐使用 Docker 和 Docker Compose 进行部署。开发或自建服务需 Node.js 运行时、PostgreSQL 数据库以及 Redis（用于缓存/队列）。"
@@ -6171,7 +6171,7 @@
     },
     "BitterSecurity/Decepticon": {
       "streak": 1,
-      "last_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
         "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
@@ -6186,8 +6186,8 @@
       }
     },
     "Niko1221/Strata": {
-      "streak": 1,
-      "last_seen_date": "2026-12-06",
+      "streak": 2,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "支持在消费级硬件上运行大语言模型的一键安装推理引擎，兼容跨平台设备。",
         "configuration": "支持 Windows、Linux 或 Mac 操作系统；硬件需配备 Intel、AMD、Nvidia 或 Apple 芯片。"
@@ -6202,11 +6202,35 @@
       }
     },
     "ArnasDon/wacrm": {
-      "streak": 1,
-      "last_seen_date": "2026-12-06",
+      "streak": 2,
+      "last_seen_date": "2026-12-07",
       "summary": {
         "what_it_does": "可自托管的 WhatsApp CRM 模板，提供共享收件箱、联系人管理、销售管道、群发广播和无代码自动化功能。",
         "configuration": "需要支持 Node.js 或 Docker 的服务器/主机环境、数据库服务以及 WhatsApp 相关 API 或账号凭证。"
+      }
+    },
+    "kunkundi/crossdesk": {
+      "streak": 1,
+      "last_seen_date": "2026-12-07",
+      "summary": {
+        "what_it_does": "一款轻量级、跨平台的远程桌面软件，支持直接通过 Web 客户端进行远程访问与控制。",
+        "configuration": "需运行在跨平台操作系统（如 Windows、Linux、macOS）上，访问端需要现代 Web 浏览器，并具备基础网络通信环境。"
+      }
+    },
+    "jesdga95/basalt": {
+      "streak": 1,
+      "last_seen_date": "2026-12-07",
+      "summary": {
+        "what_it_does": "针对 NVIDIA Blackwell 硬件架构进行了专门优化的本地大模型推理引擎。",
+        "configuration": "需要配备 NVIDIA Blackwell 架构的 GPU 硬件、对应的 CUDA/驱动程序，以及相应的深度学习推理运行时环境。"
+      }
+    },
+    "RinDig/icm-architect": {
+      "streak": 1,
+      "last_seen_date": "2026-12-07",
+      "summary": {
+        "what_it_does": "一个 Agent 技能扩展，用于将任何业务流程、想法或问题设计并转化为 ICM 工作区（利用文件夹结构作为 Agent 架构），或将现有文件夹重构为该模式。",
+        "configuration": "需要支持 Agent/LLM 运行的 Python 或相关脚本环境，以及基础的文件系统读写权限。"
       }
     }
   }
