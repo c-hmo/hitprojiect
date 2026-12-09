@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-08",
+  "last_run_date": "2026-12-09",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -18,8 +18,8 @@
       }
     },
     "rohitg00/ai-engineering-from-scratch": {
-      "streak": 6,
-      "last_seen_date": "2026-10-05",
+      "streak": 1,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "一个旨在从零开始学习、构建和部署 AI 工程的项目与资源库。",
         "configuration": "需要 Python 编程环境、常用的机器学习与深度学习框架（如 PyTorch、TensorFlow）以及 Jupyter Notebook。"
@@ -322,8 +322,8 @@
       }
     },
     "p-e-w/heretic": {
-      "streak": 5,
-      "last_seen_date": "2026-12-08",
+      "streak": 6,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "用于自动移除大语言模型（LLM）安全审查和对齐限制的工具，使用户能够获取无过滤、无阻碍的模型输出。",
         "configuration": "需要 Python 运行环境、PyTorch 等深度学习框架，以及能够运行本地开源大模型（如 Llama 等）的 GPU 显卡硬件支持。"
@@ -506,8 +506,8 @@
       }
     },
     "mvanhorn/last30days-skill": {
-      "streak": 22,
-      "last_seen_date": "2026-12-08",
+      "streak": 23,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "一个 AI 智能体（Agent）技能，能够自动检索并研究 Reddit、X（Twitter）、YouTube、Hacker News、Polymarket 及全网关于特定主题的最新信息，并生成一份有据可依的综合提炼报告。",
         "configuration": "需要 AI Agent 框架运行环境（如 Dify、LangChain 或相关 Agent 平台），以及各大社交媒体平台、搜索引擎的 API 密钥（如 Reddit API, YouTube API 等）和大语言模型（LLM）的 API 访问权限。"
@@ -1434,8 +1434,8 @@
       }
     },
     "stablyai/orca": {
-      "streak": 3,
-      "last_seen_date": "2026-12-08",
+      "streak": 4,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "一个用于运行和管理多个并行 AI 编程智能体（Agents）的开发环境（ADE），支持在桌面端和移动端使用用户自己的 API 订阅来驱动智能体。",
         "configuration": "需要支持桌面操作系统（Windows、macOS 或 Linux）或移动端设备。运行需要网络连接以及相应的 AI 编程智能体服务订阅或 API 密钥。"
@@ -1794,8 +1794,8 @@
       }
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "streak": 25,
-      "last_seen_date": "2026-12-08",
+      "streak": 26,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "为 AI 编码助手提供 Chrome 开发者工具的 MCP（模型上下文协议）连接器，使 AI 能够控制、检查和调试 Chrome 浏览器，进行前端网页的交互与调试工作。",
         "configuration": "需要 Node.js 运行环境、Chrome 浏览器，以及兼容 MCP 协议的 AI 客户端（如 Claude Desktop ）。"
@@ -1859,7 +1859,7 @@
     },
     "elastic/elasticsearch": {
       "streak": 1,
-      "last_seen_date": "2026-07-04",
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "一个免费开源的分布式 RESTful 搜索引擎，主要用于全文检索、日志分析、指标监控和实时数据分析。",
         "configuration": "需要 Java 运行环境（通常自带捆绑的 JDK），推荐 4GB 以上的物理内存（需合理配置 JVM 堆内存），支持 Linux、Windows 和 macOS 操作系统。"
@@ -2122,8 +2122,8 @@
       }
     },
     "VoltAgent/awesome-design-md": {
-      "streak": 5,
-      "last_seen_date": "2026-12-08",
+      "streak": 6,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "收集并分析了各大主流品牌设计系统的 DESIGN.md 规范文件。开发者可以直接将这些规范文件放入项目中，让 AI 编程助手（如 Cursor 等）根据规范自动生成相匹配的 UI 界面。",
         "configuration": "支持 Markdown 的文本编辑器，以及集成了 AI 编程助手（如 GitHub Copilot、Cursor、Claude Dev 等）的软件开发环境，无需特殊硬件支持。"
@@ -2218,8 +2218,8 @@
       }
     },
     "zeux/meshoptimizer": {
-      "streak": 2,
-      "last_seen_date": "2026-07-12",
+      "streak": 1,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "一个 3D 网格优化库，通过重新排列和压缩网格顶点及索引数据，来减小 3D 模型文件体积并提升 GPU 渲染速度。",
         "configuration": "需要 C++ 编译器（支持 C++11 及以上，核心部分也兼容 C99）。无任何外部依赖，极易集成到现有的 3D 渲染器或引擎中。"
@@ -2867,7 +2867,7 @@
     },
     "nodejs/node": {
       "streak": 1,
-      "last_seen_date": "2026-11-13",
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "一个开源、跨平台的 JavaScript 运行时环境，允许在浏览器外部（主要是服务器端）执行 JavaScript 代码。",
         "configuration": "需要 C++ 编译器（如 GCC/Clang 或 MSVC）、Python 3（用于构建脚本）以及支持的操作系统（Windows、macOS、Linux 或 Unix 等）。"
@@ -3498,8 +3498,8 @@
       }
     },
     "unslothai/unsloth": {
-      "streak": 3,
-      "last_seen_date": "2026-12-08",
+      "streak": 4,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "一个用于在本地运行和训练大语言模型（LLM）及扩散模型（包括 Qwen3.8、Kimi K3、DeepSeek-V4、FLUX 等）的本地图形用户界面（UI）工具。",
         "configuration": "需要 Python 运行环境、PyTorch 框架、支持 CUDA 的 NVIDIA GPU 显卡（用于大模型推理和训练），以及相关的深度学习依赖库。"
@@ -3610,8 +3610,8 @@
       }
     },
     "jundot/omlx": {
-      "streak": 3,
-      "last_seen_date": "2026-12-08",
+      "streak": 4,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "一款专为 Apple Silicon 芯片设计的大语言模型（LLM）推理服务器，支持连续批处理和 SSD 缓存技术，并可通过 macOS 菜单栏进行直观的管理。",
         "configuration": "需要搭载 Apple Silicon（M1/M2/M3 系列）芯片的 Mac 设备，运行 macOS 系统，以及足够的 SSD 存储空间用于模型缓存。"
@@ -3722,8 +3722,8 @@
       }
     },
     "ruvnet/ruflo": {
-      "streak": 14,
-      "last_seen_date": "2026-10-29",
+      "streak": 1,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "智能代理元框架，用于部署多智能体集群、协调自主工作流、构建对话式 AI 系统，支持自适应记忆、自学习和 RAG 集成。",
         "configuration": "需要 Python 运行环境，以及对接相关大语言模型（如 Claude、Hermes 等）的 API 密钥和网络连接。"
@@ -4186,8 +4186,8 @@
       }
     },
     "magnitudedev/magnitude": {
-      "streak": 1,
-      "last_seen_date": "2026-12-08",
+      "streak": 2,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "一个开源的本地大模型推理服务器，可以根据用户的硬件配置运行最适合的本地模型，并与用户现有的 AI 智能体（如 Cline, Claude Code, OpenClaw 等）无缝对接。",
         "configuration": "需要支持运行本地大模型的硬件设备（通常需要较好的 GPU 显存或 CPU/内存支持），以及安装该推理服务器所需的软件环境（如 Python、相关依赖库）和网络通信配置。"
@@ -5746,8 +5746,8 @@
       }
     },
     "prometheus/prometheus": {
-      "streak": 2,
-      "last_seen_date": "2026-11-08",
+      "streak": 1,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "开源的服务监控系统与时序数据库，主要用于采集、存储系统/应用的指标数据，并提供灵活的查询语言（PromQL）和告警功能。",
         "configuration": "基于 Go 语言编写，可通过预编译二进制文件或 Docker 镜像直接运行；通过 YAML 格式的配置文件进行规则与目标设定；需根据监控数据量准备相应的 CPU、内存与磁盘存储空间。"
@@ -6114,24 +6114,24 @@
       }
     },
     "anthropics/formal-math": {
-      "streak": 5,
-      "last_seen_date": "2026-12-08",
+      "streak": 6,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "Anthropic 用于形式化数学与定理证明的研究项目，旨在结合大语言模型推进数学推理能力和形式化代码验证。",
         "configuration": "需要 Python 环境、Lean 4 / Coq 等形式化证明助手工具链，以及大模型 API 密钥或 GPU 算力支持。"
       }
     },
     "bitcoin/bitcoin": {
-      "streak": 5,
-      "last_seen_date": "2026-12-08",
+      "streak": 6,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "比特币官方核心客户端（Bitcoin Core），实现比特币网络的全节点共识机制、区块同步、交易验证与钱包管理。",
         "configuration": "需要 C++17 编译器（GCC/Clang）、CMake、Boost 等开发依赖库，以及数百 GB 以上的磁盘存储空间（用于完整区块数据同步）。"
       }
     },
     "thesysdev/openui": {
-      "streak": 5,
-      "last_seen_date": "2026-12-08",
+      "streak": 6,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "生成式 UI（Generative UI）的开源标准与框架，支持通过大语言模型直接生成、实时渲染及交互前端 UI 组件。",
         "configuration": "需要 Node.js 或 Python 运行环境、主流前端框架支持，以及接入 LLM（如 OpenAI API 或 Ollama 本地模型）的服务能力。"
@@ -6139,7 +6139,7 @@
     },
     "andrewyng/openworker": {
       "streak": 1,
-      "last_seen_date": "2026-12-07",
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "吴恩达团队/个人推出的 AI Agent（智能体）工作节点执行框架，专注于大模型工作流的自动化任务调度与执行。",
         "configuration": "需要 Python 3.10+ 环境、第三方依赖包，以及大语言模型 API 密钥（如 OpenAI API Key）。"
@@ -6170,8 +6170,8 @@
       }
     },
     "BitterSecurity/Decepticon": {
-      "streak": 2,
-      "last_seen_date": "2026-12-08",
+      "streak": 3,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
         "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
@@ -6218,16 +6218,16 @@
       }
     },
     "jesdga95/basalt": {
-      "streak": 2,
-      "last_seen_date": "2026-12-08",
+      "streak": 3,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "针对 NVIDIA Blackwell 硬件架构进行了专门优化的本地大模型推理引擎。",
         "configuration": "需要配备 NVIDIA Blackwell 架构的 GPU 硬件、对应的 CUDA/驱动程序，以及相应的深度学习推理运行时环境。"
       }
     },
     "RinDig/icm-architect": {
-      "streak": 2,
-      "last_seen_date": "2026-12-08",
+      "streak": 3,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "一个 Agent 技能扩展，用于将任何业务流程、想法或问题设计并转化为 ICM 工作区（利用文件夹结构作为 Agent 架构），或将现有文件夹重构为该模式。",
         "configuration": "需要支持 Agent/LLM 运行的 Python 或相关脚本环境，以及基础的文件系统读写权限。"
@@ -6250,8 +6250,8 @@
       }
     },
     "jackwener/OpenCLI": {
-      "streak": 1,
-      "last_seen_date": "2026-12-08",
+      "streak": 2,
+      "last_seen_date": "2026-12-09",
       "summary": {
         "what_it_does": "将任意网站转化为命令行（CLI）工具，并为 AI Agent（如 Claude Code、Cursor、MCP 等）提供已登录 Chrome 浏览器的自动化操作能力，内置 170+ 网站适配器。",
         "configuration": "需要安装 Google Chrome 浏览器、命令行终端环境，以及相应的 AI Agent 运行环境或开发语言依赖。"
@@ -6263,6 +6263,54 @@
       "summary": {
         "what_it_does": "最全面的 Go 语言资源汇总列表，收集了各种优秀的 Go 语言框架、第三方库、软件及相关开发工具。",
         "configuration": "无需特殊配置，直接在 GitHub 上查阅即可（若需实践列表中的项目则需要安装 Go 开发环境）。"
+      }
+    },
+    "helm/helm": {
+      "streak": 1,
+      "last_seen_date": "2026-12-09",
+      "summary": {
+        "what_it_does": "Kubernetes 的包管理器，用于定义、安装、升级和管理 Kubernetes 应用的打包资源（Helm Charts）。",
+        "configuration": "需要 Kubernetes 集群并配置好 kubeconfig 文件。只需下载客户端二进制文件即可使用；从源码编译则需要 Go 语言开发环境。"
+      }
+    },
+    "prettier/prettier": {
+      "streak": 1,
+      "last_seen_date": "2026-12-09",
+      "summary": {
+        "what_it_does": "开箱即用的代码格式化工具，支持 JavaScript、TypeScript、CSS、HTML、JSON、Markdown 等多种语言的自动代码排版。",
+        "configuration": "需要 Node.js 运行环境（建议 LTS 版本），通过 npm/yarn/pnpm 进行安装，可通过 `.prettierrc` 文件进行个性化规则配置。"
+      }
+    },
+    "fluxcd/flux2": {
+      "streak": 1,
+      "last_seen_date": "2026-12-09",
+      "summary": {
+        "what_it_does": "基于 GitOps 理念的 Kubernetes 持续交付与自动化部署解决方案，自动将 Git 或 Helm 仓库中的声明式配置同步至集群。",
+        "configuration": "需要 Kubernetes 集群、安装 Flux CLI 工具，以及用于存储配置的 Git 仓库（需提供 Access Token 等认证凭证）。"
+      }
+    },
+    "rancher/rancher": {
+      "streak": 1,
+      "last_seen_date": "2026-12-09",
+      "summary": {
+        "what_it_does": "企业级多集群 Kubernetes 管理平台，提供集群部署、统一身份认证、安全策略管控及应用商店等功能。",
+        "configuration": "需要 Linux 操作系统环境、Docker 运行时或已有的 K8s 集群。硬件要求建议至少 2 核 CPU 和 4GB/8GB 以上内存。"
+      }
+    },
+    "goharbor/harbor": {
+      "streak": 1,
+      "last_seen_date": "2026-12-09",
+      "summary": {
+        "what_it_does": "Harbor 是一个开源的容器镜像仓库（CNCF 毕业项目），用于安全地存储、管理和分发容器镜像及其他 OCI 工件。提供基于角色的访问控制 (RBAC)、镜像漏洞扫描、镜像签名和安全策略管理等功能。",
+        "configuration": "运行环境通常需要 Linux 操作系统、Docker (17.06.0+) 以及 Docker Compose (1.18.0+)；如果是生产环境，可部署在 Kubernetes 集群中；硬件建议至少 2 核 CPU、4GB 内存及足够的存储空间。"
+      }
+    },
+    "grafana/loki": {
+      "streak": 1,
+      "last_seen_date": "2026-12-09",
+      "summary": {
+        "what_it_does": "Loki 是一个由 Grafana 社区开发的日志聚合系统，设计理念与 Prometheus 类似，专注于高效地收集、索引和查询日志，通常与 Grafana 搭配进行可视化分析。",
+        "configuration": "支持在 Linux 环境下直接运行 Go 二进制文件、通过 Docker 容器部署或使用 Helm 在 Kubernetes 中部署；通常需要配置日志收集客户端（如 Promtail、Fluentbit）和 Grafana 展现层；资源消耗较低，配置需求视日志吞吐量而定。"
       }
     }
   }
