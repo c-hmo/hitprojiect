@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-10",
+  "last_run_date": "2026-12-11",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -1258,8 +1258,8 @@
       }
     },
     "koala73/worldmonitor": {
-      "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "streak": 2,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "一个实时全球情报仪表盘，通过统一的态势感知界面，提供 AI 驱动的新闻聚合、地缘政治监控和关键基础设施跟踪。",
         "configuration": "通常需要前端与后端运行环境（如 Node.js 或 Python 堆栈）、数据库支持，以及对接 AI 逻辑的大模型 API 密钥。"
@@ -2122,8 +2122,8 @@
       }
     },
     "VoltAgent/awesome-design-md": {
-      "streak": 7,
-      "last_seen_date": "2026-12-10",
+      "streak": 8,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "收集并分析了各大主流品牌设计系统的 DESIGN.md 规范文件。开发者可以直接将这些规范文件放入项目中，让 AI 编程助手（如 Cursor 等）根据规范自动生成相匹配的 UI 界面。",
         "configuration": "支持 Markdown 的文本编辑器，以及集成了 AI 编程助手（如 GitHub Copilot、Cursor、Claude Dev 等）的软件开发环境，无需特殊硬件支持。"
@@ -3610,8 +3610,8 @@
       }
     },
     "jundot/omlx": {
-      "streak": 5,
-      "last_seen_date": "2026-12-10",
+      "streak": 6,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "一款专为 Apple Silicon 芯片设计的大语言模型（LLM）推理服务器，支持连续批处理和 SSD 缓存技术，并可通过 macOS 菜单栏进行直观的管理。",
         "configuration": "需要搭载 Apple Silicon（M1/M2/M3 系列）芯片的 Mac 设备，运行 macOS 系统，以及足够的 SSD 存储空间用于模型缓存。"
@@ -3850,8 +3850,8 @@
       }
     },
     "DietrichGebert/ponytail": {
-      "streak": 3,
-      "last_seen_date": "2026-10-23",
+      "streak": 1,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "一个让 AI 智能体模拟“最懒的高级开发人员”思维的工具，通过尽量避免编写不必要的代码来精简和优化代码生成。",
         "configuration": "需要 AI 智能体（Agent）运行环境、大语言模型 API 密钥（如 OpenAI）以及相应的代码执行环境。"
@@ -4186,8 +4186,8 @@
       }
     },
     "magnitudedev/magnitude": {
-      "streak": 3,
-      "last_seen_date": "2026-12-10",
+      "streak": 4,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "一个开源的本地大模型推理服务器，可以根据用户的硬件配置运行最适合的本地模型，并与用户现有的 AI 智能体（如 Cline, Claude Code, OpenClaw 等）无缝对接。",
         "configuration": "需要支持运行本地大模型的硬件设备（通常需要较好的 GPU 显存或 CPU/内存支持），以及安装该推理服务器所需的软件环境（如 Python、相关依赖库）和网络通信配置。"
@@ -4298,8 +4298,8 @@
       }
     },
     "mksglu/context-mode": {
-      "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "streak": 2,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "优化 AI 编码智能体的上下文窗口。通过沙盒化工具输出（减少 98% 空间占用）、持久化会话记忆，并通过 MCP（模型上下文协议）和钩子在 17 个平台上强制执行路由。",
         "configuration": "需要支持 MCP 协议的 AI 编码客户端/环境，以及相应的 Node.js 或 Python 运行环境来承载 MCP 服务器。"
@@ -4578,8 +4578,8 @@
       }
     },
     "cloudflare/security-audit-skill": {
-      "streak": 3,
-      "last_seen_date": "2026-11-13",
+      "streak": 1,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "一种用于多阶段安全审计的 AI 编码智能体（Coding Agent）技能，能够生成经过独立验证且机器可读的安全漏洞审计结果。",
         "configuration": "需要 Python 运行环境、兼容的 AI 智能体开发框架（如 LangChain 或类似工具）、大语言模型 API 密钥，以及用于安全分析的依赖工具链。"
@@ -5202,8 +5202,8 @@
       }
     },
     "xtool-org/xtool": {
-      "streak": 2,
-      "last_seen_date": "2026-10-15",
+      "streak": 1,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "一个跨平台的 Xcode 替代工具，允许开发者在 Linux、Windows 和 macOS 系统上使用 SwiftPM（Swift 包管理器）构建和部署 iOS 应用程序。",
         "configuration": "运行环境：支持 Linux、Windows 或 macOS 操作系统。依赖：Swift 语言环境及 SwiftPM（Swift Package Manager），以及相应的 iOS 编译与部署工具链。"
@@ -6130,16 +6130,16 @@
       }
     },
     "thesysdev/openui": {
-      "streak": 7,
-      "last_seen_date": "2026-12-10",
+      "streak": 8,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "生成式 UI（Generative UI）的开源标准与框架，支持通过大语言模型直接生成、实时渲染及交互前端 UI 组件。",
         "configuration": "需要 Node.js 或 Python 运行环境、主流前端框架支持，以及接入 LLM（如 OpenAI API 或 Ollama 本地模型）的服务能力。"
       }
     },
     "andrewyng/openworker": {
-      "streak": 2,
-      "last_seen_date": "2026-12-10",
+      "streak": 3,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "吴恩达团队/个人推出的 AI Agent（智能体）工作节点执行框架，专注于大模型工作流的自动化任务调度与执行。",
         "configuration": "需要 Python 3.10+ 环境、第三方依赖包，以及大语言模型 API 密钥（如 OpenAI API Key）。"
@@ -6162,16 +6162,16 @@
       }
     },
     "Infisical/infisical": {
-      "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "streak": 2,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "开源的机密信息管理平台，用于集中保护、同步和管理应用密钥（Secrets）、数字证书、访问权限控制以及 AI Agent 凭据。",
         "configuration": "推荐使用 Docker 和 Docker Compose 进行部署。开发或自建服务需 Node.js 运行时、PostgreSQL 数据库以及 Redis（用于缓存/队列）。"
       }
     },
     "BitterSecurity/Decepticon": {
-      "streak": 3,
-      "last_seen_date": "2026-12-09",
+      "streak": 1,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
         "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
@@ -6186,8 +6186,8 @@
       }
     },
     "Niko1221/Strata": {
-      "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "streak": 2,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "支持在消费级硬件上运行大语言模型的一键安装推理引擎，兼容跨平台设备。",
         "configuration": "支持 Windows、Linux 或 Mac 操作系统；硬件需配备 Intel、AMD、Nvidia 或 Apple 芯片。"
@@ -6218,8 +6218,8 @@
       }
     },
     "jesdga95/basalt": {
-      "streak": 4,
-      "last_seen_date": "2026-12-10",
+      "streak": 5,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "针对 NVIDIA Blackwell 硬件架构进行了专门优化的本地大模型推理引擎。",
         "configuration": "需要配备 NVIDIA Blackwell 架构的 GPU 硬件、对应的 CUDA/驱动程序，以及相应的深度学习推理运行时环境。"
@@ -6314,48 +6314,48 @@
       }
     },
     "langbot-app/LangBot": {
-      "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "streak": 2,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "生产级多平台智能 IM 机器人开发平台，支持工作流、Agent、知识库编排及插件系统，可将各类大模型（如 ChatGPT、DeepSeek 等）接入微信、飞书、钉钉、Discord、Telegram 等主流即时通讯平台。",
         "configuration": "需要 Docker 或 Python/Node.js 运行环境、所调用的 LLM API Key（如 OpenAI/DeepSeek 等），以及对应 IM 平台的开发者账号和 Bot Token。"
       }
     },
     "forcedotcom/sf-skills": {
-      "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "streak": 2,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "Salesforce 官方精选的 Agent 技能集合库，用于快速构建智能应用程序，针对 Agentforce Vibes 进行优化，同时兼容其他主流 AI 工具。",
         "configuration": "需要 Salesforce 开发者环境（如 Agentforce 相关 SDK 与开发工具链）以及兼容的 AI 工具支持。"
       }
     },
     "hindsightai/hindsight": {
-      "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "streak": 2,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "为 AI Agent 提供具备自我学习能力的记忆系统，帮助 Agent 在交互过程中持续积累、检索和利用上下文与长期记忆。",
         "configuration": "需要 Python 3.x 运行环境、依赖的向量数据库/关系型数据库，以及可调用的 LLM API 环境。"
       }
     },
     "XiaomingX/ai-money-maker-handbook": {
-      "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "streak": 2,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "AI 副业变现指南与项目大集合，汇总了利用各类 AI 工具（如文本生成、图像生成等）开展副业、获取额外收益的实操经验与教程。",
         "configuration": "为纯文本/文档类项目，无需编程运行环境；只需能够阅读 Markdown/网页的浏览器，以及实操时所需的各类 AI 工具账号。"
       }
     },
     "zed-industries/gpui": {
-      "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "streak": 2,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "一个结合了即时模式（immediate mode）与保留模式（retained mode）的 Rust 语言 GPU 加速开源 UI 框架。",
         "configuration": "需要 Rust 编译与运行环境，以及支持 GPU 加速的图形硬件和驱动。"
       }
     },
     "MiniMax-AI/minimax-code": {
-      "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "streak": 2,
+      "last_seen_date": "2026-12-11",
       "summary": {
         "what_it_does": "MiniMax 推出的代码大模型项目，旨在在成本与注意力限制下提供高效的代码生成与智能辅助能力。",
         "configuration": "需要 Python 运行环境；使用 API 需要网络接口与密钥；若本地部署/微调则需要深度学习框架（如 PyTorch）及 GPU 算力资源。"
@@ -6367,6 +6367,38 @@
       "summary": {
         "what_it_does": "一款开箱即用的免费开源桌面本地 AI 工作室，集成了 AI 聊天、图像与视频生成以及代码 Agent 功能，完全无需依赖云端服务。",
         "configuration": "支持 Windows 和 Linux 操作系统；无需安装 Docker 或使用终端命令行，但运行本地大模型与生成模型需要具备一定性能的 GPU（显存）和系统内存。"
+      }
+    },
+    "KKKKhazix/khazix-skills": {
+      "streak": 1,
+      "last_seen_date": "2026-12-11",
+      "summary": {
+        "what_it_does": "数字生命卡兹克开源的 AI Agent 技能合集，包含多模型协作（agent-cast）、存储分析、热点追踪、写作助手等 40+ 个 Agent 技能工具，兼容 Claude Code 与 Codex。",
+        "configuration": "需要支持 Claude Code、Codex 或相关 AI Agent 框架的运行环境，Python/Node.js 基础环境，以及访问对应大模型所需的 API 密钥。"
+      }
+    },
+    "MervinPraison/PraisonAI": {
+      "streak": 1,
+      "last_seen_date": "2026-12-11",
+      "summary": {
+        "what_it_does": "开源的 Python AI Agent 框架，支持完全离线运行，专为对数据隐私和合规性有严格要求的团队及个人本地部署 AI 提供服务。",
+        "configuration": "Python 3.10+ 环境，离线运行需要本地 LLM 运行时（如 Ollama、vLLM）及足够的 CPU/GPU 和内存资源，也可配合在线 LLM API 使用。"
+      }
+    },
+    "weave-os/router": {
+      "streak": 1,
+      "last_seen_date": "2026-12-11",
+      "summary": {
+        "what_it_does": "专为 Agentic 系统设计的模型路由器，能在 50 毫秒内将 Prompt 智能路由至最合适的模型，只需更改 API 端点即可降低 40%-70% 的成本。",
+        "configuration": "需要可部署 HTTP 服务/网关的环境，配置底层调用的各个大模型 API 密钥，并将现有 Agent 系统的 LLM Endpoint 替换指向该路由器。"
+      }
+    },
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+      "streak": 1,
+      "last_seen_date": "2026-12-11",
+      "summary": {
+        "what_it_does": "游戏《流放之路 2》（Path of Exile 2）的开源离线角色 Build 规划、技能加点与装备属性模拟计算工具。",
+        "configuration": "适用于 Windows / macOS / Linux 桌面操作系统，依赖 Lua / SimpleGraphic 运行环境，普通电脑配置即可运行。"
       }
     }
   }
