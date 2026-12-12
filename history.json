@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-11",
+  "last_run_date": "2026-12-12",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -411,7 +411,7 @@
     },
     "NousResearch/hermes-agent": {
       "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "一个旨在与用户共同成长和进化的 AI 智能体（Agent）框架。",
         "configuration": "通常需要 Python 3.10+ 运行环境，依赖大语言模型（LLM）的 API 接口（如 OpenAI）或本地推理后端，以及相关的 Python 依赖包。"
@@ -1258,8 +1258,8 @@
       }
     },
     "koala73/worldmonitor": {
-      "streak": 2,
-      "last_seen_date": "2026-12-11",
+      "streak": 3,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "一个实时全球情报仪表盘，通过统一的态势感知界面，提供 AI 驱动的新闻聚合、地缘政治监控和关键基础设施跟踪。",
         "configuration": "通常需要前端与后端运行环境（如 Node.js 或 Python 堆栈）、数据库支持，以及对接 AI 逻辑的大模型 API 密钥。"
@@ -1434,8 +1434,8 @@
       }
     },
     "stablyai/orca": {
-      "streak": 5,
-      "last_seen_date": "2026-12-10",
+      "streak": 1,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "一个用于运行和管理多个并行 AI 编程智能体（Agents）的开发环境（ADE），支持在桌面端和移动端使用用户自己的 API 订阅来驱动智能体。",
         "configuration": "需要支持桌面操作系统（Windows、macOS 或 Linux）或移动端设备。运行需要网络连接以及相应的 AI 编程智能体服务订阅或 API 密钥。"
@@ -3850,8 +3850,8 @@
       }
     },
     "DietrichGebert/ponytail": {
-      "streak": 1,
-      "last_seen_date": "2026-12-11",
+      "streak": 2,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "一个让 AI 智能体模拟“最懒的高级开发人员”思维的工具，通过尽量避免编写不必要的代码来精简和优化代码生成。",
         "configuration": "需要 AI 智能体（Agent）运行环境、大语言模型 API 密钥（如 OpenAI）以及相应的代码执行环境。"
@@ -4186,8 +4186,8 @@
       }
     },
     "magnitudedev/magnitude": {
-      "streak": 4,
-      "last_seen_date": "2026-12-11",
+      "streak": 5,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "一个开源的本地大模型推理服务器，可以根据用户的硬件配置运行最适合的本地模型，并与用户现有的 AI 智能体（如 Cline, Claude Code, OpenClaw 等）无缝对接。",
         "configuration": "需要支持运行本地大模型的硬件设备（通常需要较好的 GPU 显存或 CPU/内存支持），以及安装该推理服务器所需的软件环境（如 Python、相关依赖库）和网络通信配置。"
@@ -4298,8 +4298,8 @@
       }
     },
     "mksglu/context-mode": {
-      "streak": 2,
-      "last_seen_date": "2026-12-11",
+      "streak": 3,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "优化 AI 编码智能体的上下文窗口。通过沙盒化工具输出（减少 98% 空间占用）、持久化会话记忆，并通过 MCP（模型上下文协议）和钩子在 17 个平台上强制执行路由。",
         "configuration": "需要支持 MCP 协议的 AI 编码客户端/环境，以及相应的 Node.js 或 Python 运行环境来承载 MCP 服务器。"
@@ -4578,8 +4578,8 @@
       }
     },
     "cloudflare/security-audit-skill": {
-      "streak": 1,
-      "last_seen_date": "2026-12-11",
+      "streak": 2,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "一种用于多阶段安全审计的 AI 编码智能体（Coding Agent）技能，能够生成经过独立验证且机器可读的安全漏洞审计结果。",
         "configuration": "需要 Python 运行环境、兼容的 AI 智能体开发框架（如 LangChain 或类似工具）、大语言模型 API 密钥，以及用于安全分析的依赖工具链。"
@@ -5491,7 +5491,7 @@
     },
     "CopilotKit/OpenBot": {
       "streak": 1,
-      "last_seen_date": "2026-11-13",
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "开源 AI 协同工作者系统，为每个 AI 智能体配备独立的虚拟电脑环境（含浏览器、文件系统及工具），所有操作均先决策后记录，支持接入各类 AG-UI 智能体。",
         "configuration": "需要 Node.js/TypeScript 或 Python 运行环境、Docker/沙盒隔离环境、大语言模型 API 密钥（如 OpenAI/Anthropic）及相关 AG-UI 依赖库。"
@@ -6130,16 +6130,16 @@
       }
     },
     "thesysdev/openui": {
-      "streak": 8,
-      "last_seen_date": "2026-12-11",
+      "streak": 9,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "生成式 UI（Generative UI）的开源标准与框架，支持通过大语言模型直接生成、实时渲染及交互前端 UI 组件。",
         "configuration": "需要 Node.js 或 Python 运行环境、主流前端框架支持，以及接入 LLM（如 OpenAI API 或 Ollama 本地模型）的服务能力。"
       }
     },
     "andrewyng/openworker": {
-      "streak": 3,
-      "last_seen_date": "2026-12-11",
+      "streak": 4,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "吴恩达团队/个人推出的 AI Agent（智能体）工作节点执行框架，专注于大模型工作流的自动化任务调度与执行。",
         "configuration": "需要 Python 3.10+ 环境、第三方依赖包，以及大语言模型 API 密钥（如 OpenAI API Key）。"
@@ -6162,16 +6162,16 @@
       }
     },
     "Infisical/infisical": {
-      "streak": 2,
-      "last_seen_date": "2026-12-11",
+      "streak": 3,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "开源的机密信息管理平台，用于集中保护、同步和管理应用密钥（Secrets）、数字证书、访问权限控制以及 AI Agent 凭据。",
         "configuration": "推荐使用 Docker 和 Docker Compose 进行部署。开发或自建服务需 Node.js 运行时、PostgreSQL 数据库以及 Redis（用于缓存/队列）。"
       }
     },
     "BitterSecurity/Decepticon": {
-      "streak": 1,
-      "last_seen_date": "2026-12-11",
+      "streak": 2,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
         "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
@@ -6186,8 +6186,8 @@
       }
     },
     "Niko1221/Strata": {
-      "streak": 2,
-      "last_seen_date": "2026-12-11",
+      "streak": 3,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "支持在消费级硬件上运行大语言模型的一键安装推理引擎，兼容跨平台设备。",
         "configuration": "支持 Windows、Linux 或 Mac 操作系统；硬件需配备 Intel、AMD、Nvidia 或 Apple 芯片。"
@@ -6218,8 +6218,8 @@
       }
     },
     "jesdga95/basalt": {
-      "streak": 5,
-      "last_seen_date": "2026-12-11",
+      "streak": 6,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "针对 NVIDIA Blackwell 硬件架构进行了专门优化的本地大模型推理引擎。",
         "configuration": "需要配备 NVIDIA Blackwell 架构的 GPU 硬件、对应的 CUDA/驱动程序，以及相应的深度学习推理运行时环境。"
@@ -6314,8 +6314,8 @@
       }
     },
     "langbot-app/LangBot": {
-      "streak": 2,
-      "last_seen_date": "2026-12-11",
+      "streak": 3,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "生产级多平台智能 IM 机器人开发平台，支持工作流、Agent、知识库编排及插件系统，可将各类大模型（如 ChatGPT、DeepSeek 等）接入微信、飞书、钉钉、Discord、Telegram 等主流即时通讯平台。",
         "configuration": "需要 Docker 或 Python/Node.js 运行环境、所调用的 LLM API Key（如 OpenAI/DeepSeek 等），以及对应 IM 平台的开发者账号和 Bot Token。"
@@ -6346,8 +6346,8 @@
       }
     },
     "zed-industries/gpui": {
-      "streak": 2,
-      "last_seen_date": "2026-12-11",
+      "streak": 3,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "一个结合了即时模式（immediate mode）与保留模式（retained mode）的 Rust 语言 GPU 加速开源 UI 框架。",
         "configuration": "需要 Rust 编译与运行环境，以及支持 GPU 加速的图形硬件和驱动。"
@@ -6386,19 +6386,35 @@
       }
     },
     "weave-os/router": {
-      "streak": 1,
-      "last_seen_date": "2026-12-11",
+      "streak": 2,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "专为 Agentic 系统设计的模型路由器，能在 50 毫秒内将 Prompt 智能路由至最合适的模型，只需更改 API 端点即可降低 40%-70% 的成本。",
         "configuration": "需要可部署 HTTP 服务/网关的环境，配置底层调用的各个大模型 API 密钥，并将现有 Agent 系统的 LLM Endpoint 替换指向该路由器。"
       }
     },
     "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
-      "streak": 1,
-      "last_seen_date": "2026-12-11",
+      "streak": 2,
+      "last_seen_date": "2026-12-12",
       "summary": {
         "what_it_does": "游戏《流放之路 2》（Path of Exile 2）的开源离线角色 Build 规划、技能加点与装备属性模拟计算工具。",
         "configuration": "适用于 Windows / macOS / Linux 桌面操作系统，依赖 Lua / SimpleGraphic 运行环境，普通电脑配置即可运行。"
+      }
+    },
+    "BaaRai/ARTEX": {
+      "streak": 1,
+      "last_seen_date": "2026-12-12",
+      "summary": {
+        "what_it_does": "一个 AI 自主渗透测试系统，支持自托管与模型无关特性，能够生成基于事实证据的安全漏洞与渗透测试结果。",
+        "configuration": "需要支持自托管的运行环境（如 Python 或 Docker）、大语言模型 API 接口或本地大模型推理节点，以及相关的网络渗透测试工具链与权限配置。"
+      }
+    },
+    "twobirdsfly/Hentai-Park": {
+      "streak": 1,
+      "last_seen_date": "2026-12-12",
+      "summary": {
+        "what_it_does": "一个跨平台的成人内容聚合客户端，涵盖图集、视频、音声、小说和游戏资源，提供聚合搜索、排行榜、在线播放/阅读、订阅追更、离线下载及隐私保护等功能。",
+        "configuration": "支持主流跨平台操作系统（如 Windows、macOS、Android 等），需要可访问相关资源站点的网络环境以及用于存储离线内容的磁盘空间。"
       }
     }
   }
