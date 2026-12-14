@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-13",
+  "last_run_date": "2026-12-14",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -410,8 +410,8 @@
       }
     },
     "NousResearch/hermes-agent": {
-      "streak": 2,
-      "last_seen_date": "2026-12-13",
+      "streak": 3,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一个旨在与用户共同成长和进化的 AI 智能体（Agent）框架。",
         "configuration": "通常需要 Python 3.10+ 运行环境，依赖大语言模型（LLM）的 API 接口（如 OpenAI）或本地推理后端，以及相关的 Python 依赖包。"
@@ -1258,8 +1258,8 @@
       }
     },
     "koala73/worldmonitor": {
-      "streak": 4,
-      "last_seen_date": "2026-12-13",
+      "streak": 5,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一个实时全球情报仪表盘，通过统一的态势感知界面，提供 AI 驱动的新闻聚合、地缘政治监控和关键基础设施跟踪。",
         "configuration": "通常需要前端与后端运行环境（如 Node.js 或 Python 堆栈）、数据库支持，以及对接 AI 逻辑的大模型 API 密钥。"
@@ -1378,8 +1378,8 @@
       }
     },
     "heygen-com/hyperframes": {
-      "streak": 2,
-      "last_seen_date": "2026-10-26",
+      "streak": 1,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一个专为 AI Agent 设计的框架，允许开发者通过编写 HTML 代码来直接渲染和生成高质量的视频内容。",
         "configuration": "需要 Node.js 运行环境，并需要配置 HeyGen 的 API 凭证以调用其底层的视频生成与渲染服务。"
@@ -1434,8 +1434,8 @@
       }
     },
     "stablyai/orca": {
-      "streak": 2,
-      "last_seen_date": "2026-12-13",
+      "streak": 3,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一个用于运行和管理多个并行 AI 编程智能体（Agents）的开发环境（ADE），支持在桌面端和移动端使用用户自己的 API 订阅来驱动智能体。",
         "configuration": "需要支持桌面操作系统（Windows、macOS 或 Linux）或移动端设备。运行需要网络连接以及相应的 AI 编程智能体服务订阅或 API 密钥。"
@@ -2682,8 +2682,8 @@
       }
     },
     "AlexsJones/llmfit": {
-      "streak": 1,
-      "last_seen_date": "2026-12-13",
+      "streak": 2,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一个命令行工具，通过单条命令帮助用户评估和寻找适合在其本地硬件（如特定的 CPU、GPU 和内存）上运行的大语言模型及服务商。",
         "configuration": "需要命令行终端环境。支持主流操作系统，通常需要基本的 Python 运行环境或直接运行其分发的二进制文件，并需要读取系统硬件配置的权限。"
@@ -3147,7 +3147,7 @@
     },
     "Alishahryar1/free-claude-code": {
       "streak": 1,
-      "last_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "允许用户在终端、应用、IDE 或手机上免费使用 Claude Code、Codex 和 Pi，并支持语音交互功能。",
         "configuration": "需要 Node.js 或 Python 运行环境，支持命令行终端或相关 IDE 插件，语音功能需要麦克风等音频硬件支持，以及稳定的网络连接。"
@@ -4186,8 +4186,8 @@
       }
     },
     "magnitudedev/magnitude": {
-      "streak": 6,
-      "last_seen_date": "2026-12-13",
+      "streak": 7,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一个开源的本地大模型推理服务器，可以根据用户的硬件配置运行最适合的本地模型，并与用户现有的 AI 智能体（如 Cline, Claude Code, OpenClaw 等）无缝对接。",
         "configuration": "需要支持运行本地大模型的硬件设备（通常需要较好的 GPU 显存或 CPU/内存支持），以及安装该推理服务器所需的软件环境（如 Python、相关依赖库）和网络通信配置。"
@@ -4250,8 +4250,8 @@
       }
     },
     "openai/skills": {
-      "streak": 5,
-      "last_seen_date": "2026-09-15",
+      "streak": 1,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "为 OpenAI Codex 提供技能目录，收集和整理了可用于 Codex 的各种技能示例、Prompt 模板和应用场景。",
         "configuration": "需要 Python 运行环境以及 OpenAI API Key（用于调用 Codex 接口和执行相关脚本）。"
@@ -4298,8 +4298,8 @@
       }
     },
     "mksglu/context-mode": {
-      "streak": 4,
-      "last_seen_date": "2026-12-13",
+      "streak": 5,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "优化 AI 编码智能体的上下文窗口。通过沙盒化工具输出（减少 98% 空间占用）、持久化会话记忆，并通过 MCP（模型上下文协议）和钩子在 17 个平台上强制执行路由。",
         "configuration": "需要支持 MCP 协议的 AI 编码客户端/环境，以及相应的 Node.js 或 Python 运行环境来承载 MCP 服务器。"
@@ -6170,8 +6170,8 @@
       }
     },
     "BitterSecurity/Decepticon": {
-      "streak": 3,
-      "last_seen_date": "2026-12-13",
+      "streak": 4,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
         "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
@@ -6186,8 +6186,8 @@
       }
     },
     "Niko1221/Strata": {
-      "streak": 4,
-      "last_seen_date": "2026-12-13",
+      "streak": 5,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "支持在消费级硬件上运行大语言模型的一键安装推理引擎，兼容跨平台设备。",
         "configuration": "支持 Windows、Linux 或 Mac 操作系统；硬件需配备 Intel、AMD、Nvidia 或 Apple 芯片。"
@@ -6218,16 +6218,16 @@
       }
     },
     "jesdga95/basalt": {
-      "streak": 7,
-      "last_seen_date": "2026-12-13",
+      "streak": 8,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "针对 NVIDIA Blackwell 硬件架构进行了专门优化的本地大模型推理引擎。",
         "configuration": "需要配备 NVIDIA Blackwell 架构的 GPU 硬件、对应的 CUDA/驱动程序，以及相应的深度学习推理运行时环境。"
       }
     },
     "RinDig/icm-architect": {
-      "streak": 1,
-      "last_seen_date": "2026-12-13",
+      "streak": 2,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一个 Agent 技能扩展，用于将任何业务流程、想法或问题设计并转化为 ICM 工作区（利用文件夹结构作为 Agent 架构），或将现有文件夹重构为该模式。",
         "configuration": "需要支持 Agent/LLM 运行的 Python 或相关脚本环境，以及基础的文件系统读写权限。"
@@ -6314,8 +6314,8 @@
       }
     },
     "langbot-app/LangBot": {
-      "streak": 4,
-      "last_seen_date": "2026-12-13",
+      "streak": 5,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "生产级多平台智能 IM 机器人开发平台，支持工作流、Agent、知识库编排及插件系统，可将各类大模型（如 ChatGPT、DeepSeek 等）接入微信、飞书、钉钉、Discord、Telegram 等主流即时通讯平台。",
         "configuration": "需要 Docker 或 Python/Node.js 运行环境、所调用的 LLM API Key（如 OpenAI/DeepSeek 等），以及对应 IM 平台的开发者账号和 Bot Token。"
@@ -6363,7 +6363,7 @@
     },
     "PurpleDoubleD/locally-uncensored": {
       "streak": 1,
-      "last_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一款开箱即用的免费开源桌面本地 AI 工作室，集成了 AI 聊天、图像与视频生成以及代码 Agent 功能，完全无需依赖云端服务。",
         "configuration": "支持 Windows 和 Linux 操作系统；无需安装 Docker 或使用终端命令行，但运行本地大模型与生成模型需要具备一定性能的 GPU（显存）和系统内存。"
@@ -6410,16 +6410,16 @@
       }
     },
     "twobirdsfly/Hentai-Park": {
-      "streak": 2,
-      "last_seen_date": "2026-12-13",
+      "streak": 3,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一个跨平台的成人内容聚合客户端，涵盖图集、视频、音声、小说和游戏资源，提供聚合搜索、排行榜、在线播放/阅读、订阅追更、离线下载及隐私保护等功能。",
         "configuration": "支持主流跨平台操作系统（如 Windows、macOS、Android 等），需要可访问相关资源站点的网络环境以及用于存储离线内容的磁盘空间。"
       }
     },
     "KeygraphHQ/shannon": {
-      "streak": 1,
-      "last_seen_date": "2026-12-13",
+      "streak": 2,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一款 AI 驱动的 Web 应用与 API 渗透测试工具，能够分析源代码、识别攻击路径并执行真实漏洞利用，在生产环境上线前验证安全漏洞。",
         "configuration": "需要源代码访问权限、待测系统的 API/Web 测试环境、AI 模型 API 密钥（如 OpenAI 等）以及 Python 运行环境。"
@@ -6434,11 +6434,43 @@
       }
     },
     "abhinavxd/libredesk": {
-      "streak": 1,
-      "last_seen_date": "2026-12-13",
+      "streak": 2,
+      "last_seen_date": "2026-12-14",
       "summary": {
         "what_it_does": "一款开源、可自托管的单二进制文件客户支持工单系统，是 Intercom、Zendesk 和 Chatwoot 的轻量级替代方案。",
         "configuration": "只需下载单个可执行二进制文件即可运行，资源开销极低，支持主流操作系统（Linux、macOS、Windows），配置简单。"
+      }
+    },
+    "horizon-rust/horizon": {
+      "streak": 1,
+      "last_seen_date": "2026-12-14",
+      "summary": {
+        "what_it_does": "AI提取失败，请检查运行日志",
+        "configuration": "无"
+      }
+    },
+    "qbittorrent/qBittorrent": {
+      "streak": 1,
+      "last_seen_date": "2026-12-14",
+      "summary": {
+        "what_it_does": "AI提取失败，请检查运行日志",
+        "configuration": "无"
+      }
+    },
+    "openai/openai-cookbook": {
+      "streak": 1,
+      "last_seen_date": "2026-12-14",
+      "summary": {
+        "what_it_does": "AI提取失败，请检查运行日志",
+        "configuration": "无"
+      }
+    },
+    "Genymobile/scrcpy": {
+      "streak": 1,
+      "last_seen_date": "2026-12-14",
+      "summary": {
+        "what_it_does": "AI提取失败，请检查运行日志",
+        "configuration": "无"
       }
     }
   }
