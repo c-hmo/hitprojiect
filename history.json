@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-16",
+  "last_run_date": "2026-12-17",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -387,7 +387,7 @@
     },
     "jamwithai/production-agentic-rag-course": {
       "streak": 1,
-      "last_seen_date": "2026-10-04",
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "一个关于如何构建和部署生产级、智能体检索增强生成（Agentic RAG）系统的实战教学课程项目。",
         "configuration": "需要 Python 3.x 开发环境、Jupyter Notebook 运行环境、相关的 RAG 与智能体框架依赖（如 LangChain、LlamaIndex、LangGraph），以及主流大语言模型（如 OpenAI）的 API 密钥。"
@@ -403,7 +403,7 @@
     },
     "aquasecurity/trivy": {
       "streak": 1,
-      "last_seen_date": "2026-06-10",
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "一款全面的安全扫描工具，用于在容器、Kubernetes、代码仓库、云平台等环境中检测安全漏洞、配置错误、敏感信息（Secrets）并生成软件物料清单（SBOM）。",
         "configuration": "作为用 Go 语言编写的单二进制文件，它支持跨平台（Linux, macOS, Windows）运行，无需复杂的运行时依赖，也可以通过 Docker 镜像或主流包管理器直接部署。"
@@ -538,8 +538,8 @@
       }
     },
     "openai/plugins": {
-      "streak": 2,
-      "last_seen_date": "2026-12-16",
+      "streak": 3,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "OpenAI 官方的插件开发示例、文档和规范库，用于帮助开发者创建、集成和部署适用于 ChatGPT 的自定义插件。",
         "configuration": "需要 Web 服务托管环境（用于托管插件的 manifest 和 API 接口），支持 OpenAPI 规范，需要 Python 或 Node.js 等开发语言，以及 OpenAI 开发者账号与 API Key。"
@@ -1130,8 +1130,8 @@
       }
     },
     "mattpocock/skills": {
-      "streak": 2,
-      "last_seen_date": "2026-12-16",
+      "streak": 3,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "一个工程技能和最佳实践知识库，收集了作者个人的 Claude AI 助手规则与上下文（.claude 目录），用于提升工程协作与 AI 辅助编程效率。",
         "configuration": "无需特殊的运行环境和硬件要求。该项目主要由 Markdown 文档和配置文件组成，直接阅读即可，或需要支持自定义上下文规则的 AI 工具（如 Claude）来加载这些配置。"
@@ -1258,8 +1258,8 @@
       }
     },
     "koala73/worldmonitor": {
-      "streak": 7,
-      "last_seen_date": "2026-12-16",
+      "streak": 8,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "一个实时全球情报仪表盘，通过统一的态势感知界面，提供 AI 驱动的新闻聚合、地缘政治监控和关键基础设施跟踪。",
         "configuration": "通常需要前端与后端运行环境（如 Node.js 或 Python 堆栈）、数据库支持，以及对接 AI 逻辑的大模型 API 密钥。"
@@ -1378,8 +1378,8 @@
       }
     },
     "heygen-com/hyperframes": {
-      "streak": 3,
-      "last_seen_date": "2026-12-16",
+      "streak": 4,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "一个专为 AI Agent 设计的框架，允许开发者通过编写 HTML 代码来直接渲染和生成高质量的视频内容。",
         "configuration": "需要 Node.js 运行环境，并需要配置 HeyGen 的 API 凭证以调用其底层的视频生成与渲染服务。"
@@ -1403,7 +1403,7 @@
     },
     "shanraisshan/claude-code-best-practice": {
       "streak": 1,
-      "last_seen_date": "2026-06-26",
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "该项目分享了将 Claude 用于软件开发的最佳实践与指南，旨在帮助开发者从“凭感觉写代码（vibe coding）”向“智能代理工程（agentic engineering）”转变，从而更高效地利用 Claude 进行编程和工程化开发。",
         "configuration": "该项目主要为文档、提示词模板和实践指南。配置要求极低，通常仅需要一个能够访问 Claude AI（Anthropic API 或网页端）的账号，以及基础的浏览器或 Markdown 阅读器。"
@@ -4186,8 +4186,8 @@
       }
     },
     "magnitudedev/magnitude": {
-      "streak": 9,
-      "last_seen_date": "2026-12-16",
+      "streak": 10,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "一个开源的本地大模型推理服务器，可以根据用户的硬件配置运行最适合的本地模型，并与用户现有的 AI 智能体（如 Cline, Claude Code, OpenClaw 等）无缝对接。",
         "configuration": "需要支持运行本地大模型的硬件设备（通常需要较好的 GPU 显存或 CPU/内存支持），以及安装该推理服务器所需的软件环境（如 Python、相关依赖库）和网络通信配置。"
@@ -4298,8 +4298,8 @@
       }
     },
     "mksglu/context-mode": {
-      "streak": 7,
-      "last_seen_date": "2026-12-16",
+      "streak": 8,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "优化 AI 编码智能体的上下文窗口。通过沙盒化工具输出（减少 98% 空间占用）、持久化会话记忆，并通过 MCP（模型上下文协议）和钩子在 17 个平台上强制执行路由。",
         "configuration": "需要支持 MCP 协议的 AI 编码客户端/环境，以及相应的 Node.js 或 Python 运行环境来承载 MCP 服务器。"
@@ -6170,8 +6170,8 @@
       }
     },
     "BitterSecurity/Decepticon": {
-      "streak": 6,
-      "last_seen_date": "2026-12-16",
+      "streak": 7,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
         "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
@@ -6218,8 +6218,8 @@
       }
     },
     "jesdga95/basalt": {
-      "streak": 10,
-      "last_seen_date": "2026-12-16",
+      "streak": 11,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "针对 NVIDIA Blackwell 硬件架构进行了专门优化的本地大模型推理引擎。",
         "configuration": "需要配备 NVIDIA Blackwell 架构的 GPU 硬件、对应的 CUDA/驱动程序，以及相应的深度学习推理运行时环境。"
@@ -6314,8 +6314,8 @@
       }
     },
     "langbot-app/LangBot": {
-      "streak": 7,
-      "last_seen_date": "2026-12-16",
+      "streak": 8,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "生产级多平台智能 IM 机器人开发平台，支持工作流、Agent、知识库编排及插件系统，可将各类大模型（如 ChatGPT、DeepSeek 等）接入微信、飞书、钉钉、Discord、Telegram 等主流即时通讯平台。",
         "configuration": "需要 Docker 或 Python/Node.js 运行环境、所调用的 LLM API Key（如 OpenAI/DeepSeek 等），以及对应 IM 平台的开发者账号和 Bot Token。"
@@ -6354,16 +6354,16 @@
       }
     },
     "MiniMax-AI/minimax-code": {
-      "streak": 2,
-      "last_seen_date": "2026-12-11",
+      "streak": 1,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "MiniMax 推出的代码大模型项目，旨在在成本与注意力限制下提供高效的代码生成与智能辅助能力。",
         "configuration": "需要 Python 运行环境；使用 API 需要网络接口与密钥；若本地部署/微调则需要深度学习框架（如 PyTorch）及 GPU 算力资源。"
       }
     },
     "PurpleDoubleD/locally-uncensored": {
-      "streak": 3,
-      "last_seen_date": "2026-12-16",
+      "streak": 4,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "一款开箱即用的免费开源桌面本地 AI 工作室，集成了 AI 聊天、图像与视频生成以及代码 Agent 功能，完全无需依赖云端服务。",
         "configuration": "支持 Windows 和 Linux 操作系统；无需安装 Docker 或使用终端命令行，但运行本地大模型与生成模型需要具备一定性能的 GPU（显存）和系统内存。"
@@ -6371,7 +6371,7 @@
     },
     "KKKKhazix/khazix-skills": {
       "streak": 1,
-      "last_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "数字生命卡兹克开源的 AI Agent 技能合集，包含多模型协作（agent-cast）、存储分析、热点追踪、写作助手等 40+ 个 Agent 技能工具，兼容 Claude Code 与 Codex。",
         "configuration": "需要支持 Claude Code、Codex 或相关 AI Agent 框架的运行环境，Python/Node.js 基础环境，以及访问对应大模型所需的 API 密钥。"
@@ -6410,8 +6410,8 @@
       }
     },
     "twobirdsfly/Hentai-Park": {
-      "streak": 5,
-      "last_seen_date": "2026-12-16",
+      "streak": 6,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "一个跨平台的成人内容聚合客户端，涵盖图集、视频、音声、小说和游戏资源，提供聚合搜索、排行榜、在线播放/阅读、订阅追更、离线下载及隐私保护等功能。",
         "configuration": "支持主流跨平台操作系统（如 Windows、macOS、Android 等），需要可访问相关资源站点的网络环境以及用于存储离线内容的磁盘空间。"
@@ -6442,8 +6442,8 @@
       }
     },
     "horizon-rust/horizon": {
-      "streak": 3,
-      "last_seen_date": "2026-12-16",
+      "streak": 4,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "使用 Rust 语言重写的 Minecraft（我的世界）26.3 版本实现。",
         "configuration": "需要 Rust 开发环境（包含 rustc 和 cargo），以及支持 Rust 编译与运行的主流操作系统（Windows、macOS 或 Linux）。"
@@ -6474,11 +6474,35 @@
       }
     },
     "danieldaeschle/rusty-teams": {
-      "streak": 2,
-      "last_seen_date": "2026-12-16",
+      "streak": 3,
+      "last_seen_date": "2026-12-17",
       "summary": {
         "what_it_does": "一个基于 Rust 开发的快速、原生的 Microsoft Teams 第三方聊天客户端。",
         "configuration": "需要 Rust 运行或编译环境、主流操作系统（Windows、macOS 或 Linux），以及可用的 Microsoft Teams 账号。"
+      }
+    },
+    "Zaneris/passenger": {
+      "streak": 1,
+      "last_seen_date": "2026-12-17",
+      "summary": {
+        "what_it_does": "一款基于 Avalonia 构建的开源 C# 和 .NET 跨平台 IDE，支持 Windows、macOS 和 Linux。内置基于 Roslyn 的编辑器、支持热重载的调试器、CPU 和内存分析器、Avalonia 及 WPF 的 XAML 工具，以及供 AI 编码 Agent 使用的 MCP 服务器。",
+        "configuration": "支持系统：Windows、macOS 或 Linux；运行环境：.NET SDK / C# 环境以及 Avalonia 相关 UI 库依赖。"
+      }
+    },
+    "vllm-project/vllm-ascend": {
+      "streak": 1,
+      "last_seen_date": "2026-12-17",
+      "summary": {
+        "what_it_does": "由社区维护的 vLLM 硬件插件，专门用于在华为昇腾（Huawei Ascend）AI 硬件上运行和大语言模型推理加速。",
+        "configuration": "硬件要求：华为昇腾（Ascend）NPU/AI 处理器；软件/环境需求：Python 环境、vLLM 基础框架以及华为 CANN 软件栈。"
+      }
+    },
+    "gofiber/fiber": {
+      "streak": 1,
+      "last_seen_date": "2026-12-17",
+      "summary": {
+        "what_it_does": "一个受 Express 启发的 Go 语言 Web 开发框架，旨在提供极高的性能、极低的内存占用和便捷的 API 开发体验。",
+        "configuration": "编程语言与运行环境：Go 语言环境（通常需要 Go 1.18 及以上版本）；依赖管理：Go Modules。"
       }
     }
   }
