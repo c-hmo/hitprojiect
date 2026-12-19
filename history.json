@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-18",
+  "last_run_date": "2026-12-19",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -114,8 +114,8 @@
       }
     },
     "obra/superpowers": {
-      "streak": 1,
-      "last_seen_date": "2026-12-18",
+      "streak": 2,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "一个智能体（Agentic）技能框架与软件开发方法论，旨在帮助开发者更高效地构建、组织和运行 AI Agent 的能力与工作流。",
         "configuration": "通常需要 Python 运行环境，安装相关的依赖库，并需要配置相应的大语言模型（LLM）API 密钥（如 OpenAI 等）。"
@@ -402,8 +402,8 @@
       }
     },
     "aquasecurity/trivy": {
-      "streak": 2,
-      "last_seen_date": "2026-12-18",
+      "streak": 3,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "一款全面的安全扫描工具，用于在容器、Kubernetes、代码仓库、云平台等环境中检测安全漏洞、配置错误、敏感信息（Secrets）并生成软件物料清单（SBOM）。",
         "configuration": "作为用 Go 语言编写的单二进制文件，它支持跨平台（Linux, macOS, Windows）运行，无需复杂的运行时依赖，也可以通过 Docker 镜像或主流包管理器直接部署。"
@@ -538,8 +538,8 @@
       }
     },
     "openai/plugins": {
-      "streak": 4,
-      "last_seen_date": "2026-12-18",
+      "streak": 5,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "OpenAI 官方的插件开发示例、文档和规范库，用于帮助开发者创建、集成和部署适用于 ChatGPT 的自定义插件。",
         "configuration": "需要 Web 服务托管环境（用于托管插件的 manifest 和 API 接口），支持 OpenAPI 规范，需要 Python 或 Node.js 等开发语言，以及 OpenAI 开发者账号与 API Key。"
@@ -1130,8 +1130,8 @@
       }
     },
     "mattpocock/skills": {
-      "streak": 4,
-      "last_seen_date": "2026-12-18",
+      "streak": 5,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "一个工程技能和最佳实践知识库，收集了作者个人的 Claude AI 助手规则与上下文（.claude 目录），用于提升工程协作与 AI 辅助编程效率。",
         "configuration": "无需特殊的运行环境和硬件要求。该项目主要由 Markdown 文档和配置文件组成，直接阅读即可，或需要支持自定义上下文规则的 AI 工具（如 Claude）来加载这些配置。"
@@ -1402,8 +1402,8 @@
       }
     },
     "shanraisshan/claude-code-best-practice": {
-      "streak": 2,
-      "last_seen_date": "2026-12-18",
+      "streak": 3,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "该项目分享了将 Claude 用于软件开发的最佳实践与指南，旨在帮助开发者从“凭感觉写代码（vibe coding）”向“智能代理工程（agentic engineering）”转变，从而更高效地利用 Claude 进行编程和工程化开发。",
         "configuration": "该项目主要为文档、提示词模板和实践指南。配置要求极低，通常仅需要一个能够访问 Claude AI（Anthropic API 或网页端）的账号，以及基础的浏览器或 Markdown 阅读器。"
@@ -1546,8 +1546,8 @@
       }
     },
     "commaai/openpilot": {
-      "streak": 1,
-      "last_seen_date": "2026-12-18",
+      "streak": 2,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "一个开源的机器人操作系统，主要用于升级和改进 300 多种受支持车型的自动驾驶辅助功能（如车道保持、自适应巡航等）。",
         "configuration": "需要专门的 comma 硬件设备（如 Comma 3X）、兼容的汽车及对应的线束；软件层面基于 Linux 系统，涉及 Python 和 C++ 运行环境。"
@@ -4186,8 +4186,8 @@
       }
     },
     "magnitudedev/magnitude": {
-      "streak": 11,
-      "last_seen_date": "2026-12-18",
+      "streak": 12,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "一个开源的本地大模型推理服务器，可以根据用户的硬件配置运行最适合的本地模型，并与用户现有的 AI 智能体（如 Cline, Claude Code, OpenClaw 等）无缝对接。",
         "configuration": "需要支持运行本地大模型的硬件设备（通常需要较好的 GPU 显存或 CPU/内存支持），以及安装该推理服务器所需的软件环境（如 Python、相关依赖库）和网络通信配置。"
@@ -4298,8 +4298,8 @@
       }
     },
     "mksglu/context-mode": {
-      "streak": 9,
-      "last_seen_date": "2026-12-18",
+      "streak": 10,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "优化 AI 编码智能体的上下文窗口。通过沙盒化工具输出（减少 98% 空间占用）、持久化会话记忆，并通过 MCP（模型上下文协议）和钩子在 17 个平台上强制执行路由。",
         "configuration": "需要支持 MCP 协议的 AI 编码客户端/环境，以及相应的 Node.js 或 Python 运行环境来承载 MCP 服务器。"
@@ -5339,7 +5339,7 @@
     },
     "php/php-src": {
       "streak": 1,
-      "last_seen_date": "2026-10-30",
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "PHP 官方源代码库，包含 PHP 语言的核心解释器、标准库及扩展，用于解析和执行 PHP 脚本。",
         "configuration": "需要 C 语言编译器（如 GCC、Clang 或 MSVC）、Make 构建工具、Autoconf 以及相关开发依赖库，支持 Linux、macOS 和 Windows 系统。"
@@ -6170,8 +6170,8 @@
       }
     },
     "BitterSecurity/Decepticon": {
-      "streak": 8,
-      "last_seen_date": "2026-12-18",
+      "streak": 9,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
         "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
@@ -6314,8 +6314,8 @@
       }
     },
     "langbot-app/LangBot": {
-      "streak": 9,
-      "last_seen_date": "2026-12-18",
+      "streak": 10,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "生产级多平台智能 IM 机器人开发平台，支持工作流、Agent、知识库编排及插件系统，可将各类大模型（如 ChatGPT、DeepSeek 等）接入微信、飞书、钉钉、Discord、Telegram 等主流即时通讯平台。",
         "configuration": "需要 Docker 或 Python/Node.js 运行环境、所调用的 LLM API Key（如 OpenAI/DeepSeek 等），以及对应 IM 平台的开发者账号和 Bot Token。"
@@ -6346,8 +6346,8 @@
       }
     },
     "zed-industries/gpui": {
-      "streak": 3,
-      "last_seen_date": "2026-12-12",
+      "streak": 1,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "一个结合了即时模式（immediate mode）与保留模式（retained mode）的 Rust 语言 GPU 加速开源 UI 框架。",
         "configuration": "需要 Rust 编译与运行环境，以及支持 GPU 加速的图形硬件和驱动。"
@@ -6394,8 +6394,8 @@
       }
     },
     "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
-      "streak": 2,
-      "last_seen_date": "2026-12-12",
+      "streak": 1,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "游戏《流放之路 2》（Path of Exile 2）的开源离线角色 Build 规划、技能加点与装备属性模拟计算工具。",
         "configuration": "适用于 Windows / macOS / Linux 桌面操作系统，依赖 Lua / SimpleGraphic 运行环境，普通电脑配置即可运行。"
@@ -6410,8 +6410,8 @@
       }
     },
     "twobirdsfly/Hentai-Park": {
-      "streak": 7,
-      "last_seen_date": "2026-12-18",
+      "streak": 8,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "一个跨平台的成人内容聚合客户端，涵盖图集、视频、音声、小说和游戏资源，提供聚合搜索、排行榜、在线播放/阅读、订阅追更、离线下载及隐私保护等功能。",
         "configuration": "支持主流跨平台操作系统（如 Windows、macOS、Android 等），需要可访问相关资源站点的网络环境以及用于存储离线内容的磁盘空间。"
@@ -6491,7 +6491,7 @@
     },
     "vllm-project/vllm-ascend": {
       "streak": 1,
-      "last_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "由社区维护的 vLLM 硬件插件，专门用于在华为昇腾（Huawei Ascend）AI 硬件上运行和大语言模型推理加速。",
         "configuration": "硬件要求：华为昇腾（Ascend）NPU/AI 处理器；软件/环境需求：Python 环境、vLLM 基础框架以及华为 CANN 软件栈。"
@@ -6506,11 +6506,51 @@
       }
     },
     "google-gemini/gemini-skills": {
-      "streak": 1,
-      "last_seen_date": "2026-12-18",
+      "streak": 2,
+      "last_seen_date": "2026-12-19",
       "summary": {
         "what_it_does": "该项目为 Google Gemini API、SDK 以及智能体（Agent）/模型交互提供了一套“技能”（Skills）扩展与代码集成方案，旨在增强 Gemini 在特定任务中的交互逻辑与处理能力。",
         "configuration": "需要 Python 或 Node.js 运行环境、相应的 Google GenAI SDK 依赖包、有效的 Gemini API 密钥，以及能够正常访问 Google API 服务的网络环境。"
+      }
+    },
+    "Ray-lea/Argus": {
+      "streak": 1,
+      "last_seen_date": "2026-12-19",
+      "summary": {
+        "what_it_does": "一款基于 Rust 和 GPUI Kit 开发的现代化 Windows 任务管理器。",
+        "configuration": "运行环境：Windows 系统；编程语言与框架：Rust、GPUI Kit。"
+      }
+    },
+    "Leonxlnx/cinetic": {
+      "streak": 1,
+      "last_seen_date": "2026-12-19",
+      "summary": {
+        "what_it_does": "通过代码直接生成电影级产品发布短片和动态设计的工具，支持由 AI 编码代理（Coding Agent）指导和驱动创作。",
+        "configuration": "需要代码运行环境（如 Node.js 或 Python 等）以及配合使用的 AI 编码助手/大模型 API。"
+      }
+    },
+    "unitycatalog/unitycatalog": {
+      "streak": 1,
+      "last_seen_date": "2026-12-19",
+      "summary": {
+        "what_it_does": "一个开源、支持多模态的数据与 AI 资产目录（Catalog），用于统一管理数据资产、函数及 AI 模型。",
+        "configuration": "需要 Java/Python 等通用后端运行环境，以及对应的数据平台或 AI 框架依赖。"
+      }
+    },
+    "fastrepl/anarlog": {
+      "streak": 1,
+      "last_seen_date": "2026-12-19",
+      "summary": {
+        "what_it_does": "一款开源、本地优先的私密会议 AI 笔记应用。无 Bot 接入，基于 Rust/GPUI 原生构建，数据存储于本地 SQLite，支持自备 API 密钥（BYOK）。",
+        "configuration": "运行环境：桌面操作系统；编程语言/框架：Rust、GPUI；存储：本地 SQLite；外部依赖：需要自备 LLM API 密钥。"
+      }
+    },
+    "NVIDIA/physicsnemo": {
+      "streak": 1,
+      "last_seen_date": "2026-12-19",
+      "summary": {
+        "what_it_does": "一个用于研究、实现、训练和部署前沿物理人工智能（Physics-AI）模型的开源框架。",
+        "configuration": "需要基于 Python 语言环境，依赖 PyTorch 框架及 NVIDIA CUDA 工具包，硬件上通常需要支持 CUDA 的 NVIDIA GPU。"
       }
     }
   }
