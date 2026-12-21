@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-20",
+  "last_run_date": "2026-12-21",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -538,8 +538,8 @@
       }
     },
     "openai/plugins": {
-      "streak": 6,
-      "last_seen_date": "2026-12-20",
+      "streak": 7,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "OpenAI 官方的插件开发示例、文档和规范库，用于帮助开发者创建、集成和部署适用于 ChatGPT 的自定义插件。",
         "configuration": "需要 Web 服务托管环境（用于托管插件的 manifest 和 API 接口），支持 OpenAPI 规范，需要 Python 或 Node.js 等开发语言，以及 OpenAI 开发者账号与 API Key。"
@@ -1314,8 +1314,8 @@
       }
     },
     "1jehuang/jcode": {
-      "streak": 7,
-      "last_seen_date": "2026-08-05",
+      "streak": 1,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一个用于运行、测试和评估 AI 编码代理（Coding Agent）的测试基准与框架（Harness）。",
         "configuration": "通常需要 Python 运行环境及依赖管理工具（如 pip/poetry），相关的 AI 模型 API 密钥（如 OpenAI API Key），以及可能需要 Docker 等容器化环境来安全地执行代理生成的代码。"
@@ -1402,8 +1402,8 @@
       }
     },
     "shanraisshan/claude-code-best-practice": {
-      "streak": 4,
-      "last_seen_date": "2026-12-20",
+      "streak": 5,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "该项目分享了将 Claude 用于软件开发的最佳实践与指南，旨在帮助开发者从“凭感觉写代码（vibe coding）”向“智能代理工程（agentic engineering）”转变，从而更高效地利用 Claude 进行编程和工程化开发。",
         "configuration": "该项目主要为文档、提示词模板和实践指南。配置要求极低，通常仅需要一个能够访问 Claude AI（Anthropic API 或网页端）的账号，以及基础的浏览器或 Markdown 阅读器。"
@@ -1922,8 +1922,8 @@
       }
     },
     "immich-app/immich": {
-      "streak": 1,
-      "last_seen_date": "2026-12-20",
+      "streak": 2,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一款高性能的自托管（Self-hosted）照片与视频管理解决方案，功能类似于私有部署的 Google Photos。",
         "configuration": "推荐使用 Docker 和 Docker Compose 进行部署。依赖 PostgreSQL (带有 pgvector 扩展) 和 Redis。进行人脸识别和目标检测等 AI 任务时，需要一定的 CPU/GPU 计算资源。"
@@ -3114,8 +3114,8 @@
       }
     },
     "antirez/ds4": {
-      "streak": 1,
-      "last_seen_date": "2026-12-20",
+      "streak": 2,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "由 Redis 创始人 antirez 开发的本地推理引擎，专为 DeepSeek 4 Flash 和 PRO 模型设计，支持在 Metal、CUDA 和 ROCm 架构下进行硬件加速推理。",
         "configuration": "需要支持 Metal（Mac 设备）、CUDA（NVIDIA 显卡）或 ROCm（AMD 显卡）的硬件环境，C/C++ 编译器，以及下载好的 DeepSeek 模型权重文件。"
@@ -4130,8 +4130,8 @@
       }
     },
     "debpalash/VoiceStudio": {
-      "streak": 2,
-      "last_seen_date": "2026-10-27",
+      "streak": 1,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一个开源、完全本地运行的 ElevenLabs 替代方案，支持多达 646 种语言的声音克隆、声音设计、视频配音、听写、语音转文字以及有声书制作。",
         "configuration": "需要 Python 运行环境及 PyTorch 等深度学习相关依赖库，由于涉及声音克隆和模型推理，强烈建议配置具有高显存的 NVIDIA GPU 显卡。"
@@ -4186,8 +4186,8 @@
       }
     },
     "magnitudedev/magnitude": {
-      "streak": 13,
-      "last_seen_date": "2026-12-20",
+      "streak": 14,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一个开源的本地大模型推理服务器，可以根据用户的硬件配置运行最适合的本地模型，并与用户现有的 AI 智能体（如 Cline, Claude Code, OpenClaw 等）无缝对接。",
         "configuration": "需要支持运行本地大模型的硬件设备（通常需要较好的 GPU 显存或 CPU/内存支持），以及安装该推理服务器所需的软件环境（如 Python、相关依赖库）和网络通信配置。"
@@ -4298,8 +4298,8 @@
       }
     },
     "mksglu/context-mode": {
-      "streak": 11,
-      "last_seen_date": "2026-12-20",
+      "streak": 12,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "优化 AI 编码智能体的上下文窗口。通过沙盒化工具输出（减少 98% 空间占用）、持久化会话记忆，并通过 MCP（模型上下文协议）和钩子在 17 个平台上强制执行路由。",
         "configuration": "需要支持 MCP 协议的 AI 编码客户端/环境，以及相应的 Node.js 或 Python 运行环境来承载 MCP 服务器。"
@@ -4467,7 +4467,7 @@
     },
     "SnailSploit/Claude-Red": {
       "streak": 1,
-      "last_seen_date": "2026-10-24",
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "专为 Claude 技能（Skills）系统设计的攻击性安全技能库。通过结构化的 Markdown 文件，赋予 Claude 在 SQL 注入、shellcode 编写、EDR 规避及漏洞利用开发等特定安全领域的专家级方法论。",
         "configuration": "Claude 平台账号/API 访问权限，以及支持导入自定义技能（Skills）的系统环境。"
@@ -5314,8 +5314,8 @@
       }
     },
     "sickn33/agentic-awesome-skills": {
-      "streak": 1,
-      "last_seen_date": "2026-12-20",
+      "streak": 2,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一个本地优先的 Agent 控制平面，提供 2,600+ 智能体技能目录发现、自主选择、堆栈验证与规划功能，包含 CLI、本地 MCP 服务、插件及 Workbench。",
         "configuration": "需要 Python/Node.js 等基础运行环境，支持运行 CLI 命令行与本地 MCP (Model Context Protocol) 协议服务，适用于本地或服务器开发环境。"
@@ -5954,8 +5954,8 @@
       }
     },
     "ag-ui-protocol/ag-ui": {
-      "streak": 14,
-      "last_seen_date": "2026-12-03",
+      "streak": 1,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一个 Agent 与用户交互（AG-UI）协议，旨在简化并标准化将 AI Agent（智能体）集成到前端应用中的过程。",
         "configuration": "需要 JavaScript/TypeScript 前端开发环境（如 Node.js），并结合对应的前端框架（如 React、Vue 等）使用。"
@@ -6170,8 +6170,8 @@
       }
     },
     "BitterSecurity/Decepticon": {
-      "streak": 10,
-      "last_seen_date": "2026-12-20",
+      "streak": 11,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
         "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
@@ -6410,8 +6410,8 @@
       }
     },
     "twobirdsfly/Hentai-Park": {
-      "streak": 9,
-      "last_seen_date": "2026-12-20",
+      "streak": 10,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一个跨平台的成人内容聚合客户端，涵盖图集、视频、音声、小说和游戏资源，提供聚合搜索、排行榜、在线播放/阅读、订阅追更、离线下载及隐私保护等功能。",
         "configuration": "支持主流跨平台操作系统（如 Windows、macOS、Android 等），需要可访问相关资源站点的网络环境以及用于存储离线内容的磁盘空间。"
@@ -6434,8 +6434,8 @@
       }
     },
     "abhinavxd/libredesk": {
-      "streak": 2,
-      "last_seen_date": "2026-12-14",
+      "streak": 1,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一款开源、可自托管的单二进制文件客户支持工单系统，是 Intercom、Zendesk 和 Chatwoot 的轻量级替代方案。",
         "configuration": "只需下载单个可执行二进制文件即可运行，资源开销极低，支持主流操作系统（Linux、macOS、Windows），配置简单。"
@@ -6506,24 +6506,24 @@
       }
     },
     "google-gemini/gemini-skills": {
-      "streak": 3,
-      "last_seen_date": "2026-12-20",
+      "streak": 4,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "该项目为 Google Gemini API、SDK 以及智能体（Agent）/模型交互提供了一套“技能”（Skills）扩展与代码集成方案，旨在增强 Gemini 在特定任务中的交互逻辑与处理能力。",
         "configuration": "需要 Python 或 Node.js 运行环境、相应的 Google GenAI SDK 依赖包、有效的 Gemini API 密钥，以及能够正常访问 Google API 服务的网络环境。"
       }
     },
     "Ray-lea/Argus": {
-      "streak": 2,
-      "last_seen_date": "2026-12-20",
+      "streak": 3,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一款基于 Rust 和 GPUI Kit 开发的现代化 Windows 任务管理器。",
         "configuration": "运行环境：Windows 系统；编程语言与框架：Rust、GPUI Kit。"
       }
     },
     "Leonxlnx/cinetic": {
-      "streak": 2,
-      "last_seen_date": "2026-12-20",
+      "streak": 3,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "通过代码直接生成电影级产品发布短片和动态设计的工具，支持由 AI 编码代理（Coding Agent）指导和驱动创作。",
         "configuration": "需要代码运行环境（如 Node.js 或 Python 等）以及配合使用的 AI 编码助手/大模型 API。"
@@ -6538,8 +6538,8 @@
       }
     },
     "fastrepl/anarlog": {
-      "streak": 2,
-      "last_seen_date": "2026-12-20",
+      "streak": 3,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一款开源、本地优先的私密会议 AI 笔记应用。无 Bot 接入，基于 Rust/GPUI 原生构建，数据存储于本地 SQLite，支持自备 API 密钥（BYOK）。",
         "configuration": "运行环境：桌面操作系统；编程语言/框架：Rust、GPUI；存储：本地 SQLite；外部依赖：需要自备 LLM API 密钥。"
@@ -6554,16 +6554,16 @@
       }
     },
     "google/GNM": {
-      "streak": 1,
-      "last_seen_date": "2026-12-20",
+      "streak": 2,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "一个开源的参数化人体模型与感知栈生态系统，首个组件为 GNM Head，专注于 3D 人体头部建模与计算机视觉感知任务。",
         "configuration": "需要 Python 运行环境、主流深度学习框架（如 PyTorch）、3D 图形渲染库，以及支持 CUDA 显卡加速的 GPU 硬件。"
       }
     },
     "HiveForensics-AI/knolo-core": {
-      "streak": 1,
-      "last_seen_date": "2026-12-20",
+      "streak": 2,
+      "last_seen_date": "2026-12-21",
       "summary": {
         "what_it_does": "专为 AI Agent 打造的开源知识共享框架，可将知识打包为可移植、可验证的“知识镜像”，支持通过 MCP 协议在本地挂载使用，无需依赖向量数据库。",
         "configuration": "需要本地开发环境、支持 MCP (Model Context Protocol) 协议的 AI Agent 客户端或框架，以及 Python/Node.js 基础运行环境。"
@@ -6583,6 +6583,22 @@
       "summary": {
         "what_it_does": "基于苹果“查找 (Find My)”网络的开源设备追踪框架，允许用户利用普通蓝牙 BLE 设备自制个人专用的“AirTag”。",
         "configuration": "需要 macOS 系统（用于运行主控制程序和 Mail 插件）、支持 BLE（低功耗蓝牙）的微控制器硬件（如 ESP32、Nordic nRF51/nRF52 等）及固件烧录工具。"
+      }
+    },
+    "google-research/harness2": {
+      "streak": 1,
+      "last_seen_date": "2026-12-21",
+      "summary": {
+        "what_it_does": "Google Research 开发的测试评估框架/套件，主要用于机器学习模型和科研实验的自动化基准测试与性能评估。",
+        "configuration": "通常需要 Python 3.8+ 环境，集成 JAX、TensorFlow 或 PyTorch 等深度学习框架及相关依赖包；进行模型评估时可能需要 GPU 或 TPU 硬件加速。"
+      }
+    },
+    "openhackai/OpenHack": {
+      "streak": 1,
+      "last_seen_date": "2026-12-21",
+      "summary": {
+        "what_it_does": "一款开源渗透测试（Pentest）自动化框架，旨在简化和集成网络安全评估、漏洞扫描与渗透测试任务。",
+        "configuration": "建议在 Linux 或 macOS 系统下运行，需要 Python 或 Docker 运行环境及相关网络安全工具链依赖；执行渗透测试需具备相应的网络权限与安全测试环境。"
       }
     }
   }
