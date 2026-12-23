@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-22",
+  "last_run_date": "2026-12-23",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -450,8 +450,8 @@
       }
     },
     "HKUDS/Vibe-Trading": {
-      "streak": 1,
-      "last_seen_date": "2026-12-22",
+      "streak": 2,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "一个基于 AI 的个人交易代理系统，利用大语言模型（LLM）和相关技术来分析市场情绪并进行量化/辅助交易决策。",
         "configuration": "需要 Python 3.10+ 环境、PyTorch 及相关的金融数据分析与机器学习依赖库。此外，还需要配置大语言模型 API 密钥（如 OpenAI API）或本地 GPU 推理环境，以及交易所/交易平台的 API 密钥用于执行交易。"
@@ -538,8 +538,8 @@
       }
     },
     "openai/plugins": {
-      "streak": 8,
-      "last_seen_date": "2026-12-22",
+      "streak": 9,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "OpenAI 官方的插件开发示例、文档和规范库，用于帮助开发者创建、集成和部署适用于 ChatGPT 的自定义插件。",
         "configuration": "需要 Web 服务托管环境（用于托管插件的 manifest 和 API 接口），支持 OpenAPI 规范，需要 Python 或 Node.js 等开发语言，以及 OpenAI 开发者账号与 API Key。"
@@ -611,7 +611,7 @@
     },
     "vitejs/vite": {
       "streak": 1,
-      "last_seen_date": "2026-06-07",
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "下一代前端开发与构建工具。它利用浏览器原生 ESM 实现了极速的开发服务器启动和热更新（HMR），并集成了 Rollup 进行高效的生产环境打包。",
         "configuration": "需要 Node.js 运行环境（建议使用最新的 LTS 版本），支持现代浏览器，可结合 npm、yarn 或 pnpm 等主流包管理器使用。"
@@ -707,7 +707,7 @@
     },
     "google/skills": {
       "streak": 1,
-      "last_seen_date": "2026-11-13",
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "为 Google 产品和技术提供 AI 智能体（Agent）技能，帮助开发者构建能够与 Google 各种服务（如 Workspace、Cloud 等）进行交互和集成的智能体。",
         "configuration": "通常需要 Python 运行环境、Google Cloud 账号、相关服务的 API 启用与凭证（如 OAuth 2.0 凭证或 API 密钥），以及 AI Agent 框架（如 LangChain 等）的依赖。"
@@ -1314,8 +1314,8 @@
       }
     },
     "1jehuang/jcode": {
-      "streak": 2,
-      "last_seen_date": "2026-12-22",
+      "streak": 3,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "一个用于运行、测试和评估 AI 编码代理（Coding Agent）的测试基准与框架（Harness）。",
         "configuration": "通常需要 Python 运行环境及依赖管理工具（如 pip/poetry），相关的 AI 模型 API 密钥（如 OpenAI API Key），以及可能需要 Docker 等容器化环境来安全地执行代理生成的代码。"
@@ -1402,8 +1402,8 @@
       }
     },
     "shanraisshan/claude-code-best-practice": {
-      "streak": 6,
-      "last_seen_date": "2026-12-22",
+      "streak": 7,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "该项目分享了将 Claude 用于软件开发的最佳实践与指南，旨在帮助开发者从“凭感觉写代码（vibe coding）”向“智能代理工程（agentic engineering）”转变，从而更高效地利用 Claude 进行编程和工程化开发。",
         "configuration": "该项目主要为文档、提示词模板和实践指南。配置要求极低，通常仅需要一个能够访问 Claude AI（Anthropic API 或网页端）的账号，以及基础的浏览器或 Markdown 阅读器。"
@@ -2802,8 +2802,8 @@
       }
     },
     "alibaba/open-code-review": {
-      "streak": 20,
-      "last_seen_date": "2026-12-03",
+      "streak": 1,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "阿里巴巴开源的混合架构代码评审工具。采用“确定性流水线 + LLM Agent”架构，提供精准的行级审查注释，内置 NPE、线程安全、XSS 和 SQL 注入等安全规则，并兼容 OpenAI 和 Anthropic 等主流大模型。",
         "configuration": "需要代码托管平台（如 GitHub、GitLab）的集成权限，支持 Docker 部署，并需配置兼容的大语言模型（LLM）API 密钥及运行后端服务的相关服务器环境。"
@@ -2827,7 +2827,7 @@
     },
     "earendil-works/pi": {
       "streak": 1,
-      "last_seen_date": "2026-10-04",
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "一个AI智能体（Agent）工具包，提供统一的大语言模型API、智能体循环（Agent Loop）、终端用户界面（TUI）以及专为编码设计的智能体命令行（CLI）工具。",
         "configuration": "需要Python环境，支持TUI的现代化终端，以及用于调用大语言模型的API密钥（API Key）。"
@@ -5314,8 +5314,8 @@
       }
     },
     "sickn33/agentic-awesome-skills": {
-      "streak": 3,
-      "last_seen_date": "2026-12-22",
+      "streak": 4,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "一个本地优先的 Agent 控制平面，提供 2,600+ 智能体技能目录发现、自主选择、堆栈验证与规划功能，包含 CLI、本地 MCP 服务、插件及 Workbench。",
         "configuration": "需要 Python/Node.js 等基础运行环境，支持运行 CLI 命令行与本地 MCP (Model Context Protocol) 协议服务，适用于本地或服务器开发环境。"
@@ -6170,8 +6170,8 @@
       }
     },
     "BitterSecurity/Decepticon": {
-      "streak": 12,
-      "last_seen_date": "2026-12-22",
+      "streak": 13,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
         "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
@@ -6410,8 +6410,8 @@
       }
     },
     "twobirdsfly/Hentai-Park": {
-      "streak": 11,
-      "last_seen_date": "2026-12-22",
+      "streak": 12,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "一个跨平台的成人内容聚合客户端，涵盖图集、视频、音声、小说和游戏资源，提供聚合搜索、排行榜、在线播放/阅读、订阅追更、离线下载及隐私保护等功能。",
         "configuration": "支持主流跨平台操作系统（如 Windows、macOS、Android 等），需要可访问相关资源站点的网络环境以及用于存储离线内容的磁盘空间。"
@@ -6474,8 +6474,8 @@
       }
     },
     "danieldaeschle/rusty-teams": {
-      "streak": 4,
-      "last_seen_date": "2026-12-18",
+      "streak": 1,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "一个基于 Rust 开发的快速、原生的 Microsoft Teams 第三方聊天客户端。",
         "configuration": "需要 Rust 运行或编译环境、主流操作系统（Windows、macOS 或 Linux），以及可用的 Microsoft Teams 账号。"
@@ -6506,24 +6506,24 @@
       }
     },
     "google-gemini/gemini-skills": {
-      "streak": 5,
-      "last_seen_date": "2026-12-22",
+      "streak": 6,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "该项目为 Google Gemini API、SDK 以及智能体（Agent）/模型交互提供了一套“技能”（Skills）扩展与代码集成方案，旨在增强 Gemini 在特定任务中的交互逻辑与处理能力。",
         "configuration": "需要 Python 或 Node.js 运行环境、相应的 Google GenAI SDK 依赖包、有效的 Gemini API 密钥，以及能够正常访问 Google API 服务的网络环境。"
       }
     },
     "Ray-lea/Argus": {
-      "streak": 4,
-      "last_seen_date": "2026-12-22",
+      "streak": 5,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "一款基于 Rust 和 GPUI Kit 开发的现代化 Windows 任务管理器。",
         "configuration": "运行环境：Windows 系统；编程语言与框架：Rust、GPUI Kit。"
       }
     },
     "Leonxlnx/cinetic": {
-      "streak": 4,
-      "last_seen_date": "2026-12-22",
+      "streak": 5,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "通过代码直接生成电影级产品发布短片和动态设计的工具，支持由 AI 编码代理（Coding Agent）指导和驱动创作。",
         "configuration": "需要代码运行环境（如 Node.js 或 Python 等）以及配合使用的 AI 编码助手/大模型 API。"
@@ -6538,8 +6538,8 @@
       }
     },
     "fastrepl/anarlog": {
-      "streak": 4,
-      "last_seen_date": "2026-12-22",
+      "streak": 5,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "一款开源、本地优先的私密会议 AI 笔记应用。无 Bot 接入，基于 Rust/GPUI 原生构建，数据存储于本地 SQLite，支持自备 API 密钥（BYOK）。",
         "configuration": "运行环境：桌面操作系统；编程语言/框架：Rust、GPUI；存储：本地 SQLite；外部依赖：需要自备 LLM API 密钥。"
@@ -6554,8 +6554,8 @@
       }
     },
     "google/GNM": {
-      "streak": 3,
-      "last_seen_date": "2026-12-22",
+      "streak": 4,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "一个开源的参数化人体模型与感知栈生态系统，首个组件为 GNM Head，专注于 3D 人体头部建模与计算机视觉感知任务。",
         "configuration": "需要 Python 运行环境、主流深度学习框架（如 PyTorch）、3D 图形渲染库，以及支持 CUDA 显卡加速的 GPU 硬件。"
@@ -6587,31 +6587,31 @@
     },
     "google-research/harness2": {
       "streak": 1,
-      "last_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "Google Research 开发的测试评估框架/套件，主要用于机器学习模型和科研实验的自动化基准测试与性能评估。",
         "configuration": "通常需要 Python 3.8+ 环境，集成 JAX、TensorFlow 或 PyTorch 等深度学习框架及相关依赖包；进行模型评估时可能需要 GPU 或 TPU 硬件加速。"
       }
     },
     "openhackai/OpenHack": {
-      "streak": 2,
-      "last_seen_date": "2026-12-22",
+      "streak": 3,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "一款开源渗透测试（Pentest）自动化框架，旨在简化和集成网络安全评估、漏洞扫描与渗透测试任务。",
         "configuration": "建议在 Linux 或 macOS 系统下运行，需要 Python 或 Docker 运行环境及相关网络安全工具链依赖；执行渗透测试需具备相应的网络权限与安全测试环境。"
       }
     },
     "deepseek-ai/3FS": {
-      "streak": 1,
-      "last_seen_date": "2026-12-22",
+      "streak": 2,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "专为 AI 训练和推理工作负载设计的高性能分布式文件系统。",
         "configuration": "需要 Linux 操作系统环境、分布式服务器集群、高带宽网络（如 InfiniBand/RDMA）以及大容量存储硬件支持。"
       }
     },
     "NVIDIA/garak": {
-      "streak": 1,
-      "last_seen_date": "2026-12-22",
+      "streak": 2,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "大语言模型（LLM）漏洞扫描工具，用于评估和检测 LLM 的安全风险、偏见、幻觉及潜在漏洞。",
         "configuration": "需要 Python 运行环境（建议 Python 3.10+），以及待扫描的目标 LLM API 密钥或本地模型运行环境。"
@@ -6626,11 +6626,59 @@
       }
     },
     "MengTo/Skills": {
-      "streak": 1,
-      "last_seen_date": "2026-12-22",
+      "streak": 2,
+      "last_seen_date": "2026-12-23",
       "summary": {
         "what_it_does": "面向设计师和开发者的 AI 代理（Agent）技能库与指南，配合 Codex、Claude、Cursor 等 AI 编程助手高效构建应用和游戏。",
         "configuration": "需要接入或安装支持 AI 编程代理的工具/环境（如 Cursor、Claude、Codex 等），无特殊硬件要求。"
+      }
+    },
+    "NVIDIA/NOCA": {
+      "streak": 1,
+      "last_seen_date": "2026-12-23",
+      "summary": {
+        "what_it_does": "NVIDIA 开源的计算机使用智能体（Computer-Use Agent）及命令行工具，支持在隔离的目标机器上自动化执行桌面、浏览器和终端工作流。",
+        "configuration": "需要 Python 运行环境、CLI 终端支持、隔离的目标运行环境（如虚拟机或 Docker 容器），以及可选的 NVIDIA GPU 和相关 AI 依赖库。"
+      }
+    },
+    "kalil0321/reverse-api-engineer": {
+      "streak": 1,
+      "last_seen_date": "2026-12-23",
+      "summary": {
+        "what_it_does": "能将任意网站逆向工程生成带强类型的 API 客户端代码，可与 Claude Code、Codex、Cursor 和 OpenCode 等 AI 编程助手集成使用。",
+        "configuration": "需要 Node.js/TypeScript 或 Python 开发环境，以及对应的 AI 编程助手（如 Cursor、Claude Code 等）和相关 API 密钥。"
+      }
+    },
+    "twbs/bootstrap": {
+      "streak": 1,
+      "last_seen_date": "2026-12-23",
+      "summary": {
+        "what_it_does": "最流行的 HTML、CSS 和 JavaScript 前端框架，用于快速开发响应式、移动优先的 Web 网页应用。",
+        "configuration": "支持现代 Web 浏览器环境。可通过 CDN 链接直接引入，或在 Node.js 环境下使用 npm/yarn 安装，结合 Vite、Webpack 等构建工具及 Sass 编译器使用。"
+      }
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "streak": 1,
+      "last_seen_date": "2026-12-23",
+      "summary": {
+        "what_it_does": "一个 AI Skill（智能体技能扩展），为构建多平台专业 UI/UX 界面提供设计智能化支持与指导。",
+        "configuration": "需要支持 Agent/Skill 扩展机制的 AI 框架或大模型开发环境（如 Claude、Cursor 或兼容的 Agent 系统）。"
+      }
+    },
+    "Jakubantalik/transitions.dev": {
+      "streak": 1,
+      "last_seen_date": "2026-12-23",
+      "summary": {
+        "what_it_does": "一个 UI 动效 Agent 及过渡效果库，内置 43+ 款精心设计的界面过渡效果，旨在帮助开发者快速实现高品质的前端 UI 动画。",
+        "configuration": "需要 Node.js / JavaScript 前端开发环境，通常配合现代 Web 框架（如 React、Vue 等）及 CSS/动画依赖库使用。"
+      }
+    },
+    "hacksider/Deep-Live-Cam": {
+      "streak": 1,
+      "last_seen_date": "2026-12-23",
+      "summary": {
+        "what_it_does": "只需一张单人照片，即可实现实时摄像头换脸以及一键式视频 Deepfake（深度伪造）生成。",
+        "configuration": "需要 Python 运行环境，安装 PyTorch、ONNX Runtime、OpenCV 等 AI/图像处理依赖库；处理实时换脸通常需要支持 CUDA 的 NVIDIA GPU 等硬件 acceleration 资源。"
       }
     }
   }
