@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-23",
+  "last_run_date": "2026-12-24",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -59,7 +59,7 @@
     },
     "ruvnet/RuView": {
       "streak": 1,
-      "last_seen_date": "2026-11-10",
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "将商用 WiFi 信号转化为实时空间智能、生命体征监测和存在检测系统，在不使用摄像头的前提下实现空间感知。",
         "configuration": "支持提取 CSI（信道状态信息）的兼容 WiFi 硬件，运行数据处理算法的计算机（通常需要 Python 或 C++ 环境及相关驱动支持）。"
@@ -538,8 +538,8 @@
       }
     },
     "openai/plugins": {
-      "streak": 9,
-      "last_seen_date": "2026-12-23",
+      "streak": 10,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "OpenAI 官方的插件开发示例、文档和规范库，用于帮助开发者创建、集成和部署适用于 ChatGPT 的自定义插件。",
         "configuration": "需要 Web 服务托管环境（用于托管插件的 manifest 和 API 接口），支持 OpenAPI 规范，需要 Python 或 Node.js 等开发语言，以及 OpenAI 开发者账号与 API Key。"
@@ -570,8 +570,8 @@
       }
     },
     "sveltejs/svelte": {
-      "streak": 3,
-      "last_seen_date": "2026-11-19",
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "一个现代、高性能的前端 Web 框架，采用编译时（Compile-time）机制将代码转换为高效的纯原生 JavaScript，省去了虚拟 DOM，从而提升运行效率。",
         "configuration": "需要 Node.js 运行环境（建议 LTS 版本）以及包管理器（如 npm、yarn 或 pnpm）。"
@@ -587,7 +587,7 @@
     },
     "golang/go": {
       "streak": 1,
-      "last_seen_date": "2026-06-07",
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "Go 编程语言的官方开源代码库。Go 是一种静态强类型、编译型、具有垃圾回收机制和原生高并发支持（Goroutine）的系统编程语言。",
         "configuration": "支持主流操作系统（Linux、macOS、Windows 等）。如果是使用该语言，只需下载安装官方预编译好的二进制文件；若要从源码构建，则需要 C 编译器以及已有的 Go 环境（用于自举编译）。"
@@ -1402,8 +1402,8 @@
       }
     },
     "shanraisshan/claude-code-best-practice": {
-      "streak": 7,
-      "last_seen_date": "2026-12-23",
+      "streak": 8,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "该项目分享了将 Claude 用于软件开发的最佳实践与指南，旨在帮助开发者从“凭感觉写代码（vibe coding）”向“智能代理工程（agentic engineering）”转变，从而更高效地利用 Claude 进行编程和工程化开发。",
         "configuration": "该项目主要为文档、提示词模板和实践指南。配置要求极低，通常仅需要一个能够访问 Claude AI（Anthropic API 或网页端）的账号，以及基础的浏览器或 Markdown 阅读器。"
@@ -1546,8 +1546,8 @@
       }
     },
     "commaai/openpilot": {
-      "streak": 3,
-      "last_seen_date": "2026-12-20",
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "一个开源的机器人操作系统，主要用于升级和改进 300 多种受支持车型的自动驾驶辅助功能（如车道保持、自适应巡航等）。",
         "configuration": "需要专门的 comma 硬件设备（如 Comma 3X）、兼容的汽车及对应的线束；软件层面基于 Linux 系统，涉及 Python 和 C++ 运行环境。"
@@ -1611,10 +1611,10 @@
     },
     "keycloak/keycloak": {
       "streak": 1,
-      "last_seen_date": "2026-06-28",
+      "last_seen_date": "2026-12-24",
       "summary": {
-        "what_it_does": "AI提取失败，请检查运行日志",
-        "configuration": "无"
+        "what_it_does": "开源的身份与访问管理（IAM）系统，为现代应用和服务提供单点登录（SSO）、身份认证与授权、社交登录、用户库联合及集中式用户管理等核心功能。",
+        "configuration": "主要基于 Java 语言开发。运行环境需要 Java 17+ (JDK/JRE)；支持 Docker/Kubernetes 容器化部署；生产环境需配置关系型数据库（如 PostgreSQL、MySQL、MariaDB 或 Oracle 等）。"
       }
     },
     "Robbyant/lingbot-map": {
@@ -2802,8 +2802,8 @@
       }
     },
     "alibaba/open-code-review": {
-      "streak": 1,
-      "last_seen_date": "2026-12-23",
+      "streak": 2,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "阿里巴巴开源的混合架构代码评审工具。采用“确定性流水线 + LLM Agent”架构，提供精准的行级审查注释，内置 NPE、线程安全、XSS 和 SQL 注入等安全规则，并兼容 OpenAI 和 Anthropic 等主流大模型。",
         "configuration": "需要代码托管平台（如 GitHub、GitLab）的集成权限，支持 Docker 部署，并需配置兼容的大语言模型（LLM）API 密钥及运行后端服务的相关服务器环境。"
@@ -2826,8 +2826,8 @@
       }
     },
     "earendil-works/pi": {
-      "streak": 1,
-      "last_seen_date": "2026-12-23",
+      "streak": 2,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "一个AI智能体（Agent）工具包，提供统一的大语言模型API、智能体循环（Agent Loop）、终端用户界面（TUI）以及专为编码设计的智能体命令行（CLI）工具。",
         "configuration": "需要Python环境，支持TUI的现代化终端，以及用于调用大语言模型的API密钥（API Key）。"
@@ -3763,7 +3763,7 @@
     },
     "n8n-io/n8n": {
       "streak": 1,
-      "last_seen_date": "2026-11-19",
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "支持原生 AI 功能的合理代码（Fair-code）工作流自动化平台，结合了可视化流程构建与自定义代码，支持自托管或云端部署，内置超 400 种集成。",
         "configuration": "本地或服务器部署需要 Node.js 环境（或通过 Docker 快速部署），以及用于持久化数据的数据库（如 SQLite 或 PostgreSQL）。"
@@ -5322,8 +5322,8 @@
       }
     },
     "vllm-project/vllm": {
-      "streak": 2,
-      "last_seen_date": "2026-10-22",
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "一个针对大语言模型（LLM）的高吞吐量、低内存占用的高效推理和服务部署引擎。",
         "configuration": "需要 Linux 操作系统、Python 3.8+ 环境、PyTorch，以及支持 CUDA 的 NVIDIA GPU（或 AMD ROCm 等硬件加速卡），且需要足够的显存与内存资源。"
@@ -6051,10 +6051,10 @@
     },
     "appwrite/appwrite": {
       "streak": 1,
-      "last_seen_date": "2026-11-19",
+      "last_seen_date": "2026-12-24",
       "summary": {
-        "what_it_does": "AI提取失败，请检查运行日志",
-        "configuration": "无"
+        "what_it_does": "开源的后端即服务（BaaS）平台，为开发者和 AI Agent 提供一体化后端能力，包含用户认证、数据库、文件存储、无服务器云函数、消息推送、应用托管、实时通信以及 Web 应用防火墙（WAF）。",
+        "configuration": "主要通过容器化微服务构建。部署极其依赖 Docker 和 Docker Compose 环境；硬件配置建议至少 1 核 CPU 和 2GB 内存（推荐 2 核 CPU 及 4GB 以上内存以获得更佳性能）。"
       }
     },
     "openvinotoolkit/openvino": {
@@ -6067,7 +6067,7 @@
     },
     "solidjs/solid": {
       "streak": 1,
-      "last_seen_date": "2026-11-19",
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "一个用于构建用户界面的声明式、高效且灵活的 JavaScript 框架/库。它采用细粒度的响应性更新机制，不使用虚拟 DOM，能够直接编译为高效的真实 DOM 操作。",
         "configuration": "运行环境需要 Node.js (建议 LTS 版本)，支持 JavaScript/TypeScript 语言。通常使用 npm/yarn/pnpm 管理依赖，并结合 Vite、Rollup 或 Webpack 等构建工具进行开发与打包。"
@@ -6170,8 +6170,8 @@
       }
     },
     "BitterSecurity/Decepticon": {
-      "streak": 13,
-      "last_seen_date": "2026-12-23",
+      "streak": 14,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "这是一个专为红队演练设计的自主渗透测试/网络攻击 AI 智能体（Agent），能够自动化执行安全评估与网络对抗任务。",
         "configuration": "需要 Python 运行环境、大语言模型 API 密钥（如 OpenAI API Key），以及基础的网络安全测试工具链和 Linux 操作系统环境。"
@@ -6506,24 +6506,24 @@
       }
     },
     "google-gemini/gemini-skills": {
-      "streak": 6,
-      "last_seen_date": "2026-12-23",
+      "streak": 7,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "该项目为 Google Gemini API、SDK 以及智能体（Agent）/模型交互提供了一套“技能”（Skills）扩展与代码集成方案，旨在增强 Gemini 在特定任务中的交互逻辑与处理能力。",
         "configuration": "需要 Python 或 Node.js 运行环境、相应的 Google GenAI SDK 依赖包、有效的 Gemini API 密钥，以及能够正常访问 Google API 服务的网络环境。"
       }
     },
     "Ray-lea/Argus": {
-      "streak": 5,
-      "last_seen_date": "2026-12-23",
+      "streak": 6,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "一款基于 Rust 和 GPUI Kit 开发的现代化 Windows 任务管理器。",
         "configuration": "运行环境：Windows 系统；编程语言与框架：Rust、GPUI Kit。"
       }
     },
     "Leonxlnx/cinetic": {
-      "streak": 5,
-      "last_seen_date": "2026-12-23",
+      "streak": 6,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "通过代码直接生成电影级产品发布短片和动态设计的工具，支持由 AI 编码代理（Coding Agent）指导和驱动创作。",
         "configuration": "需要代码运行环境（如 Node.js 或 Python 等）以及配合使用的 AI 编码助手/大模型 API。"
@@ -6538,8 +6538,8 @@
       }
     },
     "fastrepl/anarlog": {
-      "streak": 5,
-      "last_seen_date": "2026-12-23",
+      "streak": 6,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "一款开源、本地优先的私密会议 AI 笔记应用。无 Bot 接入，基于 Rust/GPUI 原生构建，数据存储于本地 SQLite，支持自备 API 密钥（BYOK）。",
         "configuration": "运行环境：桌面操作系统；编程语言/框架：Rust、GPUI；存储：本地 SQLite；外部依赖：需要自备 LLM API 密钥。"
@@ -6602,8 +6602,8 @@
       }
     },
     "deepseek-ai/3FS": {
-      "streak": 2,
-      "last_seen_date": "2026-12-23",
+      "streak": 3,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "专为 AI 训练和推理工作负载设计的高性能分布式文件系统。",
         "configuration": "需要 Linux 操作系统环境、分布式服务器集群、高带宽网络（如 InfiniBand/RDMA）以及大容量存储硬件支持。"
@@ -6634,16 +6634,16 @@
       }
     },
     "NVIDIA/NOCA": {
-      "streak": 1,
-      "last_seen_date": "2026-12-23",
+      "streak": 2,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "NVIDIA 开源的计算机使用智能体（Computer-Use Agent）及命令行工具，支持在隔离的目标机器上自动化执行桌面、浏览器和终端工作流。",
         "configuration": "需要 Python 运行环境、CLI 终端支持、隔离的目标运行环境（如虚拟机或 Docker 容器），以及可选的 NVIDIA GPU 和相关 AI 依赖库。"
       }
     },
     "kalil0321/reverse-api-engineer": {
-      "streak": 1,
-      "last_seen_date": "2026-12-23",
+      "streak": 2,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "能将任意网站逆向工程生成带强类型的 API 客户端代码，可与 Claude Code、Codex、Cursor 和 OpenCode 等 AI 编程助手集成使用。",
         "configuration": "需要 Node.js/TypeScript 或 Python 开发环境，以及对应的 AI 编程助手（如 Cursor、Claude Code 等）和相关 API 密钥。"
@@ -6658,8 +6658,8 @@
       }
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "streak": 1,
-      "last_seen_date": "2026-12-23",
+      "streak": 2,
+      "last_seen_date": "2026-12-24",
       "summary": {
         "what_it_does": "一个 AI Skill（智能体技能扩展），为构建多平台专业 UI/UX 界面提供设计智能化支持与指导。",
         "configuration": "需要支持 Agent/Skill 扩展机制的 AI 框架或大模型开发环境（如 Claude、Cursor 或兼容的 Agent 系统）。"
@@ -6679,6 +6679,70 @@
       "summary": {
         "what_it_does": "只需一张单人照片，即可实现实时摄像头换脸以及一键式视频 Deepfake（深度伪造）生成。",
         "configuration": "需要 Python 运行环境，安装 PyTorch、ONNX Runtime、OpenCV 等 AI/图像处理依赖库；处理实时换脸通常需要支持 CUDA 的 NVIDIA GPU 等硬件 acceleration 资源。"
+      }
+    },
+    "mlflow/mlflow": {
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
+      "summary": {
+        "what_it_does": "开源的 AI 工程平台，专注于智能体、大语言模型（LLM）及机器学习模型的全生命周期管理，提供调试、评估、监控和生产优化功能。",
+        "configuration": "基于 Python 环境（推荐 Python 3.8+），支持单机或云端部署，可通过 pip 安装，并可与 PyTorch、TensorFlow 等主流 AI 框架结合使用。"
+      }
+    },
+    "pydantic/pydantic": {
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
+      "summary": {
+        "what_it_does": "利用 Python 的类型提示（Type Hints）进行数据验证、解析和配置管理的轻量级高效工具库。",
+        "configuration": "需要 Python 3.8 或更高版本的运行环境，通过 `pip install pydantic` 即可安装，无特殊硬件或复杂依赖要求。"
+      }
+    },
+    "apache/kafka": {
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
+      "summary": {
+        "what_it_does": "高吞吐量、分布式事件流平台，用于构建实时数据管道、流式数据分析以及系统间的异步消息解耦。",
+        "configuration": "需要 Java 运行环境（JDK 11+），部署需使用 KRaft 或 ZooKeeper 协调集群，适合多节点部署，对内存和磁盘 I/O 有一定性能要求。"
+      }
+    },
+    "dmlc/xgboost": {
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
+      "summary": {
+        "what_it_does": "高效、便携且可扩展的梯度提升（GBDT/GBRT/GBM）机器学习算法库，常用于表格数据的分类与回归任务。",
+        "configuration": "支持 Python、R、Java、Scala、C++ 等多种语言；可运行于单机环境或 Hadoop、Spark、Dask、Flink 等分布式计算平台；支持 CPU 以及 NVIDIA GPU (CUDA) 加速。"
+      }
+    },
+    "electron/electron": {
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
+      "summary": {
+        "what_it_does": "使用 JavaScript、HTML 和 CSS 等 Web 技术构建跨平台的桌面应用程序。",
+        "configuration": "运行和开发需要 Node.js 和 npm/yarn 环境；如果涉及底层源码编译，则需要 C++ 编译器（如 Visual Studio 或 GCC/Clang）、Python 3 和 Git。"
+      }
+    },
+    "eslint/eslint": {
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
+      "summary": {
+        "what_it_does": "用于查找并自动修复 JavaScript/TypeScript 代码中的语法错误、潜在 Bug 和代码风格问题。",
+        "configuration": "需要 Node.js 运行环境，通过 npm/yarn/pnpm 安装，并在项目中创建和配置 `.eslintrc` 或 `eslint.config.js` 配置文件。"
+      }
+    },
+    "gohugoio/hugo": {
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
+      "summary": {
+        "what_it_does": "极速的静态网站生成器，用于快速构建个人博客、文档网站和公司官网等。",
+        "configuration": "日常使用只需下载并安装对应操作系统的预编译二进制文件即可；从源码构建则需要 Go 语言开发环境及 Git。"
+      }
+    },
+    "mongodb/mongo": {
+      "streak": 1,
+      "last_seen_date": "2026-12-24",
+      "summary": {
+        "what_it_does": "开源的高性能面向文档的 NoSQL 数据库，以 JSON/BSON 格式存储和管理数据。",
+        "configuration": "运行环境支持主流操作系统（Linux、Windows、macOS），建议配置足够的内存和 SSD 存储；源码编译需要 C++ 编译器、Python 3 及 SCons 构建系统，通常也可以直接使用预编译安装包或 Docker 镜像部署。"
       }
     }
   }
