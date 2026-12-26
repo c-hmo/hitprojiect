@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-25",
+  "last_run_date": "2026-12-26",
   "repos": {
     "Lum1104/Understand-Anything": {
       "streak": 8,
@@ -450,8 +450,8 @@
       }
     },
     "HKUDS/Vibe-Trading": {
-      "streak": 1,
-      "last_seen_date": "2026-12-25",
+      "streak": 2,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "一个基于 AI 的个人交易代理系统，利用大语言模型（LLM）和相关技术来分析市场情绪并进行量化/辅助交易决策。",
         "configuration": "需要 Python 3.10+ 环境、PyTorch 及相关的金融数据分析与机器学习依赖库。此外，还需要配置大语言模型 API 密钥（如 OpenAI API）或本地 GPU 推理环境，以及交易所/交易平台的 API 密钥用于执行交易。"
@@ -1402,8 +1402,8 @@
       }
     },
     "shanraisshan/claude-code-best-practice": {
-      "streak": 9,
-      "last_seen_date": "2026-12-25",
+      "streak": 10,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "该项目分享了将 Claude 用于软件开发的最佳实践与指南，旨在帮助开发者从“凭感觉写代码（vibe coding）”向“智能代理工程（agentic engineering）”转变，从而更高效地利用 Claude 进行编程和工程化开发。",
         "configuration": "该项目主要为文档、提示词模板和实践指南。配置要求极低，通常仅需要一个能够访问 Claude AI（Anthropic API 或网页端）的账号，以及基础的浏览器或 Markdown 阅读器。"
@@ -1922,8 +1922,8 @@
       }
     },
     "immich-app/immich": {
-      "streak": 2,
-      "last_seen_date": "2026-12-21",
+      "streak": 1,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "一款高性能的自托管（Self-hosted）照片与视频管理解决方案，功能类似于私有部署的 Google Photos。",
         "configuration": "推荐使用 Docker 和 Docker Compose 进行部署。依赖 PostgreSQL (带有 pgvector 扩展) 和 Redis。进行人脸识别和目标检测等 AI 任务时，需要一定的 CPU/GPU 计算资源。"
@@ -2330,8 +2330,8 @@
       }
     },
     "pingdotgg/t3code": {
-      "streak": 1,
-      "last_seen_date": "2026-12-25",
+      "streak": 2,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "未提供官方描述。基于作者背景，这通常是一个与 T3 栈（TypeScript, Tailwind, tRPC, Next.js）相关的教学、演示或模板代码库。",
         "configuration": "需要 Node.js 运行环境，以及 pnpm、npm 或 yarn 等包管理器，依赖于 TypeScript 和 React 全栈开发生态。"
@@ -2802,8 +2802,8 @@
       }
     },
     "alibaba/open-code-review": {
-      "streak": 3,
-      "last_seen_date": "2026-12-25",
+      "streak": 4,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "阿里巴巴开源的混合架构代码评审工具。采用“确定性流水线 + LLM Agent”架构，提供精准的行级审查注释，内置 NPE、线程安全、XSS 和 SQL 注入等安全规则，并兼容 OpenAI 和 Anthropic 等主流大模型。",
         "configuration": "需要代码托管平台（如 GitHub、GitLab）的集成权限，支持 Docker 部署，并需配置兼容的大语言模型（LLM）API 密钥及运行后端服务的相关服务器环境。"
@@ -5170,8 +5170,8 @@
       }
     },
     "BerriAI/litellm": {
-      "streak": 1,
-      "last_seen_date": "2026-12-25",
+      "streak": 2,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "一个高性能、轻量级的 AI 网关，采用 Rust 核心与 Python SDK。支持使用统一的 OpenAI 格式或原生格式调用 100 多种 LLM API，并提供成本追踪、防护栏、负载均衡和日志记录等功能。",
         "configuration": "需要 Python 环境和 Rust 运行/编译环境；运行需要配置相应的 LLM 供应商 API 密钥（如 OpenAI、Azure、Bedrock、Anthropic 等）。"
@@ -5314,8 +5314,8 @@
       }
     },
     "sickn33/agentic-awesome-skills": {
-      "streak": 1,
-      "last_seen_date": "2026-12-25",
+      "streak": 2,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "一个本地优先的 Agent 控制平面，提供 2,600+ 智能体技能目录发现、自主选择、堆栈验证与规划功能，包含 CLI、本地 MCP 服务、插件及 Workbench。",
         "configuration": "需要 Python/Node.js 等基础运行环境，支持运行 CLI 命令行与本地 MCP (Model Context Protocol) 协议服务，适用于本地或服务器开发环境。"
@@ -5674,8 +5674,8 @@
       }
     },
     "Thysrael/Horizon": {
-      "streak": 1,
-      "last_seen_date": "2026-12-25",
+      "streak": 2,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "一款基于 AI 的个人新闻雷达，能够自动收集分析资讯并生成中英文每日新闻简报。",
         "configuration": "需要 Python 基础运行环境、大语言模型（如 OpenAI 等）的 API Key，以及定时任务运行环境（如 GitHub Actions 或 Linux 服务器）。"
@@ -6130,8 +6130,8 @@
       }
     },
     "thesysdev/openui": {
-      "streak": 10,
-      "last_seen_date": "2026-12-13",
+      "streak": 1,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "生成式 UI（Generative UI）的开源标准与框架，支持通过大语言模型直接生成、实时渲染及交互前端 UI 组件。",
         "configuration": "需要 Node.js 或 Python 运行环境、主流前端框架支持，以及接入 LLM（如 OpenAI API 或 Ollama 本地模型）的服务能力。"
@@ -6514,16 +6514,16 @@
       }
     },
     "Ray-lea/Argus": {
-      "streak": 7,
-      "last_seen_date": "2026-12-25",
+      "streak": 8,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "一款基于 Rust 和 GPUI Kit 开发的现代化 Windows 任务管理器。",
         "configuration": "运行环境：Windows 系统；编程语言与框架：Rust、GPUI Kit。"
       }
     },
     "Leonxlnx/cinetic": {
-      "streak": 7,
-      "last_seen_date": "2026-12-25",
+      "streak": 8,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "通过代码直接生成电影级产品发布短片和动态设计的工具，支持由 AI 编码代理（Coding Agent）指导和驱动创作。",
         "configuration": "需要代码运行环境（如 Node.js 或 Python 等）以及配合使用的 AI 编码助手/大模型 API。"
@@ -6538,8 +6538,8 @@
       }
     },
     "fastrepl/anarlog": {
-      "streak": 7,
-      "last_seen_date": "2026-12-25",
+      "streak": 8,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "一款开源、本地优先的私密会议 AI 笔记应用。无 Bot 接入，基于 Rust/GPUI 原生构建，数据存储于本地 SQLite，支持自备 API 密钥（BYOK）。",
         "configuration": "运行环境：桌面操作系统；编程语言/框架：Rust、GPUI；存储：本地 SQLite；外部依赖：需要自备 LLM API 密钥。"
@@ -6602,16 +6602,16 @@
       }
     },
     "deepseek-ai/3FS": {
-      "streak": 4,
-      "last_seen_date": "2026-12-25",
+      "streak": 5,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "专为 AI 训练和推理工作负载设计的高性能分布式文件系统。",
         "configuration": "需要 Linux 操作系统环境、分布式服务器集群、高带宽网络（如 InfiniBand/RDMA）以及大容量存储硬件支持。"
       }
     },
     "NVIDIA/garak": {
-      "streak": 2,
-      "last_seen_date": "2026-12-23",
+      "streak": 1,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "大语言模型（LLM）漏洞扫描工具，用于评估和检测 LLM 的安全风险、偏见、幻觉及潜在漏洞。",
         "configuration": "需要 Python 运行环境（建议 Python 3.10+），以及待扫描的目标 LLM API 密钥或本地模型运行环境。"
@@ -6642,8 +6642,8 @@
       }
     },
     "kalil0321/reverse-api-engineer": {
-      "streak": 3,
-      "last_seen_date": "2026-12-25",
+      "streak": 4,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "能将任意网站逆向工程生成带强类型的 API 客户端代码，可与 Claude Code、Codex、Cursor 和 OpenCode 等 AI 编程助手集成使用。",
         "configuration": "需要 Node.js/TypeScript 或 Python 开发环境，以及对应的 AI 编程助手（如 Cursor、Claude Code 等）和相关 API 密钥。"
@@ -6658,8 +6658,8 @@
       }
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "streak": 3,
-      "last_seen_date": "2026-12-25",
+      "streak": 4,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "一个 AI Skill（智能体技能扩展），为构建多平台专业 UI/UX 界面提供设计智能化支持与指导。",
         "configuration": "需要支持 Agent/Skill 扩展机制的 AI 框架或大模型开发环境（如 Claude、Cursor 或兼容的 Agent 系统）。"
@@ -6683,7 +6683,7 @@
     },
     "mlflow/mlflow": {
       "streak": 1,
-      "last_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "开源的 AI 工程平台，专注于智能体、大语言模型（LLM）及机器学习模型的全生命周期管理，提供调试、评估、监控和生产优化功能。",
         "configuration": "基于 Python 环境（推荐 Python 3.8+），支持单机或云端部署，可通过 pip 安装，并可与 PyTorch、TensorFlow 等主流 AI 框架结合使用。"
@@ -6746,8 +6746,8 @@
       }
     },
     "google-gemini/demolab": {
-      "streak": 1,
-      "last_seen_date": "2026-12-25",
+      "streak": 2,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "提供用于构建和复现 Google Gemini 模型演示（Demo）的技能、提示词（Prompts）以及相关脚本集合。",
         "configuration": "需要 Python 运行环境、Google Gemini API 密钥或 Google Cloud 账号凭证，以及相关 LLM/AI SDK 依赖。"
@@ -6762,8 +6762,8 @@
       }
     },
     "pydantic/monty": {
-      "streak": 1,
-      "last_seen_date": "2026-12-25",
+      "streak": 2,
+      "last_seen_date": "2026-12-26",
       "summary": {
         "what_it_does": "一个使用 Rust 编写的高安全性 Python 代码沙盒，专门用于隔离和安全地执行由 AI 生成的代码。",
         "configuration": "需要 Rust 编译环境（Cargo）、Python 解释器环境，支持常见的操作系统（Linux/macOS/Windows）。"
@@ -6775,6 +6775,46 @@
       "summary": {
         "what_it_does": "用于控制、自定义或扩展沃尔沃（Volvo）车载信息娱乐系统（IHU）的开源工具或程序。",
         "configuration": "需要适配的沃尔沃汽车车机硬件、OBD2 或 CAN 总线接口设备，以及相应的嵌入式开发环境或刷机/诊断软件工具。"
+      }
+    },
+    "ccch1mneyyy/dsh-Go": {
+      "streak": 1,
+      "last_seen_date": "2026-12-26",
+      "summary": {
+        "what_it_does": "将 DeepSeek Harness、Claude Code、Codex 等 AI Agent 移植到手机端，支持在手机本机运行 AI Agent，亦可遥控电脑。",
+        "configuration": "Go 语言运行环境，需要支持的移动设备（手机）及被控电脑端环境。"
+      }
+    },
+    "Gamer92000/echo-dot-assist": {
+      "streak": 1,
+      "last_seen_date": "2026-12-26",
+      "summary": {
+        "what_it_does": "将 Amazon Echo（Echo Dot 2/3、Echo 2）改造为本地 Home Assistant 语音卫星终端。保留原厂麦克风处理和唤醒词引擎，以轻量级 C 语言守护进程替代 Alexa，实现纯本地控制、多房间音乐及蓝牙代理。",
+        "configuration": "硬件需 Amazon Echo 硬件设备（Echo Dot 2/3、Echo 2）；软件环境需 Home Assistant、Music Assistant，支持 ESPHome 或 Wyoming 协议。"
+      }
+    },
+    "ccch1mneyyy/dsh-TUI": {
+      "streak": 1,
+      "last_seen_date": "2026-12-26",
+      "summary": {
+        "what_it_does": "DSH 官方推荐的终端用户界面（TUI）插件，具有高性能、低资源占用的特点，提供可爱像素鲸鱼界面和流畅的鼠标交互体验。",
+        "configuration": "Node.js/npm 环境，通过 npm 一键安装。"
+      }
+    },
+    "armanlife/arman-vpn-client": {
+      "streak": 1,
+      "last_seen_date": "2026-12-26",
+      "summary": {
+        "what_it_does": "非官方的 Firefox VPN 客户端，支持结合 Mozilla 账号在多平台使用 Firefox VPN 服务。",
+        "configuration": "支持的操作系统（Android、Windows、macOS 或 Linux），以及有效的 Mozilla 账号。"
+      }
+    },
+    "0x0funky/agent-sprite-forge": {
+      "streak": 1,
+      "last_seen_date": "2026-12-26",
+      "summary": {
+        "what_it_does": "该项目提供了一套 AI Agent 技能，能够根据用户请求自动生成 2D 游戏美术资源（包括角色、动作动画、地图），甚至能直接生成可在浏览器中即时游玩的完整 2D 游戏。",
+        "configuration": "通常需要 Python 或 Node.js 运行环境、相关 AI/大语言模型及图像生成服务的 API 密钥（如 OpenAI、Claude 等），以及用于运行生成游戏的现代 Web 浏览器。"
       }
     }
   }
